@@ -157,5 +157,6 @@ python -m rlvr.tests.validate_contracts --output artifacts/native-controls.json
 The native validator requires a C++ compiler. Add `--torch` in a CPU PyTorch
 environment for independent tensor-operator comparisons. These CPU checks do not
 replace the mandatory Jetson CUDA controls. The previous simple repair pilot is
-available with `jetson-repair-legacy.json`; the optional [full tasks](../../docs/full-tasks.md)
-have their own separate protocol and do not contribute to this comparison.
+available with `jetson-repair-legacy.json` for diagnostics only. The published
+[Harbor packages](../../tasks/README.md) are fixed development examples; the
+full experiment keeps its independently generated training and held-out splits.

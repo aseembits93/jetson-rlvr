@@ -1,0 +1,13 @@
+{
+  "task": "row-prefix-max",
+  "split": "train",
+  "variant": 5,
+  "suite": "cuda-repair-environments-v1",
+  "language_version": "cuda-scalar-v2",
+  "id": "train-row-prefix-max-5",
+  "faults": [
+    0,
+    1
+  ],
+  "traversal": "grid_stride"
+}

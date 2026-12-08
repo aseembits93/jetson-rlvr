@@ -6,16 +6,12 @@ container. Only /app files survive between actions, so GPU memory cannot leak
 from an agent command into the next model query.
 """
 
-import argparse
-import importlib.metadata
 import os
 import resource
-import shutil
 import subprocess
 import sys
 import tempfile
 import time
-import uuid
 from pathlib import Path
 
 from minisweagent.agents.default import DefaultAgent
@@ -23,7 +19,7 @@ from minisweagent.environments.docker import DockerEnvironment
 from minisweagent.exceptions import FormatError, TimeExceeded
 from minisweagent.models.utils.actions_text import format_observation_messages, parse_regex_actions
 
-from .core import ROOT, collect_submission, load_config, messages, read_json, write_json
+from .core import ROOT, read_json, write_json
 
 
 def clip_output(value, limit):
@@ -254,19 +250,15 @@ def episode(
     directory.mkdir(parents=True, exist_ok=False)
     workspace = directory / "workspace"
     workspace.mkdir(mode=0o700)
-    if repair_spec is not None:
-        from .repair.benchmark import prepare_workspace, prompt as repair_prompt
+    if repair_spec is None or repair_spec["task"] != task:
+        raise ValueError("A matching explicit CUDA repair spec is required")
+    from .repair.benchmark import prepare_workspace, prompt as repair_prompt
 
-        prepare_workspace(workspace, repair_spec)
-    else:
-        shutil.copyfile(
-            ROOT / "tasks" / task / "environment/starter.py", workspace / "submission.py"
-        )
-        shutil.copyfile(ROOT / "tasks" / task / "instruction.md", workspace / "instruction.md")
+    prepare_workspace(workspace, repair_spec)
     model = model_factory(config, config_path, adapter, directory, seed)
     environment = EpisodeEnvironment(workspace, config)
     model.deadline = environment.deadline = time.monotonic() + config["agent_wall_time_seconds"]
-    prompt = repair_prompt(repair_spec) if repair_spec is not None else messages(task, config)
+    prompt = repair_prompt(repair_spec)
     agent = DefaultAgent(
         model,
         environment,
@@ -288,81 +280,17 @@ def episode(
         trajectory_path=str(directory / "trajectory.json"),
     )
     try:
-        if repair_spec is not None:
-            from .repair.benchmark import read_source
+        from .repair.benchmark import read_source
 
-            sample["source"] = read_source(workspace / "submission.cu")
-            sample["instance"] = repair_spec
-        else:
-            sample["source"] = collect_submission(workspace / "submission.py", task)
+        sample["source"] = read_source(workspace / "submission.cu")
+        sample["instance"] = repair_spec
     except (OSError, ValueError, SyntaxError, UnicodeError) as error:
         sample.update(source=None, extraction_error=str(error), reward=0)
     write_json(directory / "sample.json", sample)
     return sample
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["generate", "episode"])
-    parser.add_argument("--config", required=True)
-    parser.add_argument("--output", required=True)
-    parser.add_argument("--adapter")
-    parser.add_argument("--task", required=True)
-    parser.add_argument("--step", type=int, default=0)
-    parser.add_argument("--seed", type=int)
-    args = parser.parse_args()
-    config = load_config(args.config)
-    if importlib.metadata.version("mini-swe-agent") != config["mini_swe_agent_version"]:
-        raise ValueError("mini-swe-agent version mismatch")
-    output = Path(args.output).resolve()
-    if args.command == "episode":
-        if args.seed is None:
-            parser.error("episode requires an explicit generation seed")
-        episode(config, Path(args.config).resolve(), args.task, args.adapter, output, args.seed)
-        return
-    group = dict(
-        task=args.task,
-        step=args.step,
-        adapter=args.adapter,
-        complete=False,
-        harness="mini-swe-agent",
-        mini_version=config["mini_swe_agent_version"],
-        reward_mode=config.get("reward_mode", "binary-v1"),
-        samples=[],
-    )
-    for index in range(config["group_size"]):
-        directory = output.parent / f"episode-{index:02d}"
-        if (directory / "sample.json").exists():
-            sample = read_json(directory / "sample.json")
-        else:
-            if directory.exists():
-                archive = (
-                    output.parent / "interrupted" / f"{directory.name}-{uuid.uuid4().hex[:12]}"
-                )
-                archive.parent.mkdir(exist_ok=True)
-                directory.rename(archive)
-                print(
-                    f"Preserved interrupted episode at {archive}; retrying the same seed",
-                    flush=True,
-                )
-            sample = episode(
-                config,
-                Path(args.config).resolve(),
-                args.task,
-                args.adapter,
-                directory,
-                config["seed"] + args.step * 100003 + index * 1009,
-            )
-        group["samples"].append(sample)
-        write_json(output, group)
-        print(
-            f"episode {index + 1}/{config['group_size']}: {len(sample['turns'])} turns, "
-            f"{sample['exit_status']}",
-            flush=True,
-        )
-    group["complete"] = True
-    write_json(output, group)
-
-
 if __name__ == "__main__":
+    from .repair.rollout import main
+
     main()

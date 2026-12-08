@@ -1,0 +1,9 @@
+services:
+  main:
+    runtime: nvidia
+    network_mode: none
+    cap_drop: [NET_RAW]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility

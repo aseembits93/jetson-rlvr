@@ -329,7 +329,7 @@ async def evaluate(training, output, split="test"):
         "",
         f"Environment-level success requires at least {primary['minimum_graded_gain']:.0%} graded-score gain and a positive lower bound of the {primary['simultaneous_confidence']:.1%} paired program-cluster bootstrap interval (Bonferroni adjustment over {primary['comparison_family_size']} declared environments). {primary['environments_with_supported_gain']} environments meet this criterion. These are approximate bootstrap intervals, not exact coverage guarantees.",
         "",
-        "Scope: synthetic CUDA repair within shared operation contracts, with held-out programs and seeds. This does not establish improvement on the original TopK/contours tasks or arbitrary CUDA programming. No speed claim is made. Pilot episodes are excluded, and the checkpoint rule and evaluation seeds were frozen before RL.",
+        "Scope: synthetic CUDA repair within shared operation contracts, with held-out programs and seeds. This does not establish improvement on arbitrary CUDA programming. No speed claim is made. Pilot episodes are excluded, and the checkpoint rule and evaluation seeds were frozen before RL.",
         "",
     ]
     if split == "development":

@@ -5,13 +5,13 @@ Train a coding model with reinforcement learning from verifiable rewards on an
 with NF4 QLoRA, the mini-swe-agent coding harness, CUDA verification, and Harbor
 evaluation.
 
-The agent repairs CUDA kernels in a working scaffold. The default tasks are:
+The agent repairs CUDA kernels in a working scaffold. The three [Harbor packages](tasks/README.md) are:
 
 | Task | Required behavior |
 |---|---|
-| Masked row argmax | Select the first eligible maximum; return −1 for empty masks |
-| Row-prefix maximum | Compute inclusive prefix maxima independently within each row |
-| Masked cumulative sum | Accumulate eligible values, including the current column |
+| [Masked row argmax](tasks/masked-row-argmax/) | Select the first eligible maximum; return −1 for empty masks |
+| [Row-prefix maximum](tasks/row-prefix-max/) | Compute inclusive prefix maxima independently within each row |
+| [Masked cumulative sum](tasks/masked-cumsum/) | Accumulate eligible values, including the current column |
 
 Each episode permits four shell actions, 4,096 prompt tokens, and 1,024 generated
 tokens per action. The agent can inspect, edit, and test kernels.
@@ -32,7 +32,8 @@ python -m rlvr.repair.experiment \
   --search artifacts/qualification --output artifacts/experiment
 ```
 
-Follow the [setup and experiment protocol](rlvr/repair/README.md) first. It covers
+For direct Harbor runs, see [package instructions](tasks/README.md). Follow the
+[setup and experiment protocol](rlvr/repair/README.md) for training. It covers
 JetPack, separate policy and Harbor environments, the ARM64 Docker image, and
 reproducible commands. Use a persistent terminal; run one experiment at a time.
 

@@ -38,21 +38,22 @@ class MiniQLoRAAgent(BaseAgent):
         self.seed = int(generation_seed)
         self.adapter = adapter
         self.policy_python = select_policy_python(self.config, policy_python)
-        self.repair_spec_path = Path(repair_spec_path).resolve() if repair_spec_path else None
+        self.repair_spec_path = (
+            Path(repair_spec_path).resolve()
+            if repair_spec_path
+            else ROOT / "tasks" / task_id / "instance.json"
+        )
 
     async def setup(self, environment):
         pass
 
     async def run(self, instruction, environment, context):
-        if self.repair_spec_path:
-            from .repair.benchmark import instruction as repair_instruction
+        from .repair.benchmark import instruction as repair_instruction
 
-            spec = read_json(self.repair_spec_path)
-            if self.config["reward_mode"] != "cuda-repair-v1" or spec["task"] != self.task_id:
-                raise ValueError("Repair Harbor instance mismatch")
-            expected = repair_instruction(spec)
-        else:
-            expected = (ROOT / "tasks" / self.task_id / "instruction.md").read_text()
+        spec = read_json(self.repair_spec_path)
+        if self.config["reward_mode"] != "cuda-repair-v1" or spec["task"] != self.task_id:
+            raise ValueError("Repair Harbor instance mismatch")
+        expected = repair_instruction(spec)
         if instruction.strip() != expected.strip():
             raise ValueError("Harbor instruction differs from the frozen mini task")
         self.logs_dir.mkdir(parents=True, exist_ok=True)
@@ -61,32 +62,16 @@ class MiniQLoRAAgent(BaseAgent):
             self.policy_python,
             "-u",
             "-m",
-            "rlvr.mini_rollout",
-            "episode",
+            "rlvr.repair.rollout",
             "--config",
             str(self.config_path),
-            "--task",
-            self.task_id,
+            "--spec",
+            str(self.repair_spec_path),
             "--seed",
             str(self.seed),
             "--output",
             str(episode_dir),
         ]
-        if self.repair_spec_path:
-            command = [
-                self.policy_python,
-                "-u",
-                "-m",
-                "rlvr.repair.rollout",
-                "--config",
-                str(self.config_path),
-                "--spec",
-                str(self.repair_spec_path),
-                "--seed",
-                str(self.seed),
-                "--output",
-                str(episode_dir),
-            ]
         if self.adapter:
             command += ["--adapter", self.adapter]
         with (self.logs_dir / "mini-process.log").open("w") as log:
@@ -116,12 +101,8 @@ class MiniQLoRAAgent(BaseAgent):
         if not artifact_valid:
             # Always grade every planned episode. This explicit invalid artifact
             # can only fail the protected policy check; preserve raw workspace.
-            source = (
-                "// invalid artifact\n"
-                if self.repair_spec_path
-                else "# Invalid final artifact: see mini-episode/sample.json\n"
-            )
-        suffix = "cu" if self.repair_spec_path else "py"
+            source = "// invalid artifact\n"
+        suffix = "cu"
         submission = self.logs_dir / f"final-submission.{suffix}"
         submission.write_text(source)
         await environment.upload_file(
@@ -166,7 +147,7 @@ class DiagnosticArtifactAgent(BaseAgent):
     def version(self):
         return "1"
 
-    def __init__(self, *, submission, target="/app/submission.py", **kwargs):
+    def __init__(self, *, submission, target="/app/submission.cu", **kwargs):
         super().__init__(**kwargs)
         self.submission = Path(submission).resolve()
         self.target = target

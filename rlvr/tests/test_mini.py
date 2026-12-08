@@ -16,16 +16,19 @@ class MiniIntegration(unittest.TestCase):
     def test_actual_agent_edit_observe_revise_submit(self):
         from rlvr.core import ROOT, load_config, read_json
         from rlvr.mini_rollout import LocalQLoRAModel, episode
+        from rlvr.repair.benchmark import instances
 
-        config_path = ROOT / "rlvr/configs/jetson.json"
+        config_path = ROOT / "rlvr/configs/jetson-repair-legacy.json"
         config = load_config(config_path)
+
+        spec = instances("pilot")[0]
 
         class ScriptedModel(LocalQLoRAModel):
             def query(self, history, **kwargs):
                 scripts = [
-                    "printf 'def topk(x,k): return 1\\n' > submission.py; cat submission.py",
-                    "sed -i 's/return 1/return 2/' submission.py; python3 -c 'from submission import topk; assert topk(0,0)==2'; test ! -e /tests; test ! -e /var/run/docker.sock",
-                    "python3 -c 'import torch; x=torch.ones(4, device=\"cuda\"); assert x.sum().item()==4; print(torch.cuda.get_device_name(0))'",
+                    "printf '    out[0] = 1;\\n' | python3 apply_kernel.py; cat submission.cu",
+                    "sed -i 's/out\\[0\\] = 1/out[0] = 2/' submission.cu; test ! -e /tests; test ! -e /var/run/docker.sock",
+                    "python3 check.py",
                     "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
                 ]
                 if self.turns:
@@ -43,14 +46,15 @@ class MiniIntegration(unittest.TestCase):
             result = episode(
                 config,
                 config_path,
-                "deepselect-topk",
+                "vector-add",
                 None,
                 Path(temp) / "episode",
                 42,
                 model_factory=ScriptedModel,
+                repair_spec=spec,
             )
             self.assertEqual(result["exit_status"], "Submitted")
-            self.assertEqual(result["source"], "def topk(x,k): return 2\n")
+            self.assertIn("out[0] = 2", result["source"])
             trajectory = read_json(result["trajectory_path"])
             self.assertEqual(trajectory["trajectory_format"], "mini-swe-agent-1.1")
             self.assertEqual(trajectory["info"]["mini_version"], "2.4.6")

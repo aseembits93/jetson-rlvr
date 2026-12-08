@@ -205,9 +205,8 @@ def smoke(args, config):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["turn", "update", "smoke"])
-    parser.add_argument("--config", default=str(ROOT / "rlvr/configs/jetson.json"))
+    parser.add_argument("--config", default=str(ROOT / "rlvr/configs/jetson-repair.json"))
     parser.add_argument("--adapter")
-    parser.add_argument("--task", choices=["deepselect-topk", "opencv-contours"])
     parser.add_argument("--step", type=int, default=0)
     parser.add_argument("--group")
     parser.add_argument("--request")

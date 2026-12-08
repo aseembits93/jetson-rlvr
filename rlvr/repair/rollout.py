@@ -1,4 +1,4 @@
-"""One actual mini-swe-agent repair episode; same model worker as the full tasks."""
+"""One actual mini-swe-agent repair episode; local QLoRA policy and protected CUDA repair contract."""
 
 import argparse
 import importlib.metadata

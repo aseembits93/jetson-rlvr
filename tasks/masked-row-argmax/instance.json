@@ -1,0 +1,13 @@
+{
+  "task": "masked-row-argmax",
+  "split": "train",
+  "variant": 5,
+  "suite": "cuda-repair-environments-v1",
+  "language_version": "cuda-scalar-v2",
+  "id": "train-masked-row-argmax-5",
+  "faults": [
+    0,
+    1
+  ],
+  "traversal": "grid_stride"
+}

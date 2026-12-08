@@ -1,0 +1,21 @@
+schema_version = "1.4"
+artifacts = ["/app/submission.cu"]
+
+[task]
+name = "cuda-repair-v1/train-row-prefix-max-5"
+[metadata]
+metric = "cuda-repair-v1"
+[agent]
+timeout_sec = 2100.0
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+user = "root"
+[environment]
+build_timeout_sec = 1800.0
+cpus = 4
+memory_mb = 3072
+network_mode = "no-network"
+
+[verifier.env]
+RLVR_EVALUATION_SEED = "20261208"

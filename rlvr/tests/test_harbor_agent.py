@@ -10,15 +10,13 @@ import unittest
 
 @unittest.skipUnless(importlib.util.find_spec("harbor"), "requires the Harbor environment")
 class HarborAgentTests(unittest.IsolatedAsyncioTestCase):
-    async def exercise(self, source, returncode=0, repair=False):
+    async def exercise(self, source, returncode=0, repair=True):
         from harbor.models.agent.context import AgentContext
         from rlvr.core import ROOT, read_json
         from rlvr.harbor_agent import MiniQLoRAAgent
 
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            # Exercise a real child process without loading a model or CUDA.
-            # Its data is a diagnostic fixture, never an evaluation episode.
             worker = root / "diagnostic-policy"
             sample = dict(
                 source=source,
@@ -26,16 +24,9 @@ class HarborAgentTests(unittest.IsolatedAsyncioTestCase):
                 turns=[dict(prompt_ids=[10, 11], completion_ids=[12, 13, 14])],
             )
             worker.write_text(
-                f"#!{sys.executable}\n"
-                "import json, pathlib, sys\n"
-                "args = sys.argv[1:]\n"
-                'output = pathlib.Path(args[args.index("--output") + 1])\n'
-                "output.mkdir()\n"
-                '(output / "invocation.json").write_text(json.dumps(args))\n'
-                f'(output / "sample.json").write_text({json.dumps(sample)!r})\n'
-                f"sys.exit({returncode})\n"
+                f'#!{sys.executable}\nimport json, pathlib, sys\nargs = sys.argv[1:]\noutput = pathlib.Path(args[args.index("--output") + 1])\noutput.mkdir()\n(output / "invocation.json").write_text(json.dumps(args))\n(output / "sample.json").write_text({json.dumps(sample)!r})\nsys.exit({returncode})\n'
             )
-            worker.chmod(0o700)
+            worker.chmod(448)
 
             class ArtifactEnvironment:
                 uploads = []
@@ -45,46 +36,35 @@ class HarborAgentTests(unittest.IsolatedAsyncioTestCase):
 
             environment = ArtifactEnvironment()
             context = AgentContext()
-            if repair:
-                from rlvr.repair.benchmark import instances, instruction as repair_instruction
+            from rlvr.repair.benchmark import instances, instruction as repair_instruction
 
-                spec = instances("pilot")[0]
-                spec_path = root / "instance.json"
-                spec_path.write_text(json.dumps(spec))
+            spec = instances("pilot")[0]
+            spec_path = root / "instance.json"
+            spec_path.write_text(json.dumps(spec))
             agent = MiniQLoRAAgent(
                 logs_dir=root / "agent",
                 model_name="diagnostic",
                 skip_model_parsing=True,
-                training_config=ROOT
-                / ("rlvr/configs/jetson-repair.json" if repair else "rlvr/configs/jetson-3b.json"),
-                task_id="vector-add" if repair else "deepselect-topk",
+                training_config=ROOT / "rlvr/configs/jetson-repair-legacy.json",
+                task_id="vector-add",
                 generation_seed=400001009,
-                repair_spec_path=spec_path if repair else None,
+                repair_spec_path=spec_path,
                 adapter="/diagnostic/frozen-adapter",
                 policy_python=str(worker),
             )
-            instruction = (
-                repair_instruction(spec)
-                if repair
-                else (ROOT / "tasks/deepselect-topk/instruction.md").read_text()
-            )
+            instruction = repair_instruction(spec)
             if returncode:
                 with self.assertRaisesRegex(RuntimeError, f"worker exited {returncode}"):
                     await agent.run(instruction, environment, context)
                 self.assertEqual(environment.uploads, [])
                 self.assertFalse((root / "agent/policy.json").exists())
                 return
-
             await agent.run(instruction, environment, context)
             self.assertEqual(len(environment.uploads), 1)
             target, artifact = environment.uploads[0]
-            self.assertEqual(target, "/app/submission.cu" if repair else "/app/submission.py")
+            self.assertEqual(target, "/app/submission.cu")
             if source is None:
-                self.assertTrue(
-                    artifact.startswith(
-                        "// invalid artifact" if repair else "# Invalid final artifact:"
-                    )
-                )
+                self.assertTrue(artifact.startswith("// invalid artifact"))
             else:
                 self.assertEqual(artifact, source)
             self.assertEqual(context.n_input_tokens, 2)
@@ -93,22 +73,16 @@ class HarborAgentTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(context.metadata["artifact_valid"], source is not None)
             self.assertEqual(context.metadata["generation_seed"], 400001009)
             self.assertEqual(context.metadata["adapter"], "/diagnostic/frozen-adapter")
-            self.assertEqual(
-                context.metadata["system_prompt_version"],
-                "cuda-repair-v1" if repair else "cuda-ready-v2",
-            )
+            self.assertEqual(context.metadata["system_prompt_version"], "cuda-repair-v1")
             self.assertEqual(read_json(root / "agent/policy.json"), context.metadata)
             args = read_json(root / "agent/mini-episode/invocation.json")
-            if repair:
-                self.assertEqual(args[:3], ["-u", "-m", "rlvr.repair.rollout"])
-                self.assertEqual(args[args.index("--spec") + 1], str(spec_path.resolve()))
-            else:
-                self.assertEqual(args[:4], ["-u", "-m", "rlvr.mini_rollout", "episode"])
+            self.assertEqual(args[:3], ["-u", "-m", "rlvr.repair.rollout"])
+            self.assertEqual(args[args.index("--spec") + 1], str(spec_path.resolve()))
             self.assertEqual(args[args.index("--seed") + 1], "400001009")
             self.assertEqual(args[args.index("--adapter") + 1], "/diagnostic/frozen-adapter")
 
     async def test_completed_episode_preserves_artifact_and_provenance(self):
-        await self.exercise("def topk(x, k):\n    return None\n")
+        await self.exercise("// diagnostic CUDA artifact\n")
 
     async def test_invalid_artifact_remains_a_scored_attempt(self):
         await self.exercise(None)
