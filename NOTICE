@@ -1,0 +1,7 @@
+Jetson RLVR
+Copyright 2026 Aseem Saxena and contributors.
+
+The optional contour diagnostic control derives border-following conventions
+from OpenCV 4.12.0 (contours_new.cpp and contours_common.hpp), distributed under
+the Apache License, Version 2.0. The control is adapted to CUDA union/find and
+parallel boundary ranking. See THIRD_PARTY.md and licenses/OpenCV-Apache-2.0.txt.

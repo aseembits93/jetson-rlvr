@@ -1,0 +1,11 @@
+# Install the Jetson CUDA PyTorch wheel first; do not replace it with CPU PyTorch.
+torch==2.8.0
+numpy==1.26.4
+bitsandbytes @ https://pypi.jetson-ai-lab.io/jp6/cu126/+f/0ab/491344d1daf5d/bitsandbytes-0.48.0.dev0%2Bff389db-cp310-cp310-linux_aarch64.whl#sha256=0ab491344d1daf5dd7524879498fae6323b404a27b9f96ff7d0b1d770f7ae9cd
+transformers==4.57.3
+peft==0.18.0
+accelerate==1.12.0
+huggingface-hub==0.36.2
+datasets==4.4.1
+mini-swe-agent==2.4.6
+ninja==1.13.2

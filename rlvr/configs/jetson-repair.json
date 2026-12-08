@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "tasks": [
+    "vector-add",
+    "row-sum",
+    "row-argmax"
+  ],
+  "group_size": 4,
+  "steps": 12,
+  "max_prompt_tokens": 4096,
+  "max_new_tokens": 1024,
+  "temperature": 0.8,
+  "learning_rate": 5e-06,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "logprob_chunk_size": 16,
+  "clip_epsilon": 0.2,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "zero_variance_patience": 6,
+  "min_available_memory_gib": 4.5,
+  "grader_timeout_seconds": 1900,
+  "grader_host": null,
+  "grader_repo": null,
+  "grader_profile": "jetson",
+  "reward_mode": "cuda-repair-v1",
+  "harness": "mini-swe-agent",
+  "mini_swe_agent_version": "2.4.6",
+  "agent_step_limit": 4,
+  "agent_wall_time_seconds": 1800,
+  "agent_command_timeout_seconds": 180,
+  "observation_char_limit": 4000,
+  "system_prompt_version": "cuda-repair-v1",
+  "agent_image": "rlvr-grader:jetson"
+}
