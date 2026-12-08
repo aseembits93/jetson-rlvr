@@ -80,7 +80,7 @@ def export_task(target, task):
         "`tests/` contains its own verifier code and has no dependency on the host\n"
         "repository. Build context is restricted to `environment/`.\n\n"
         "From the repository root on Jetson:\n\n```bash\n"
-        f"~/harbor-venv/bin/harbor run --path tasks/{task} --agent oracle \\\n"
+        f"PYTHONPATH=. ~/harbor-venv/bin/harbor run --path tasks/{task} --agent oracle \\\n"
         "  --env rlvr.harbor_environment:JetsonDockerEnvironment \\\n"
         f"  --n-concurrent 1 --job-name {task}-oracle\n```\n\n"
         "Use a fresh job name on subsequent runs. The repository's environment\n"

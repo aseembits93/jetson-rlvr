@@ -19,7 +19,7 @@ repository. Build context is restricted to `environment/`.
 From the repository root on Jetson:
 
 ```bash
-~/harbor-venv/bin/harbor run --path tasks/row-prefix-max --agent oracle \
+PYTHONPATH=. ~/harbor-venv/bin/harbor run --path tasks/row-prefix-max --agent oracle \
   --env rlvr.harbor_environment:JetsonDockerEnvironment \
   --n-concurrent 1 --job-name row-prefix-max-oracle
 ```

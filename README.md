@@ -35,7 +35,7 @@ python -m rlvr.repair.experiment \
 For direct Harbor runs, see [package instructions](tasks/README.md). Follow the
 [setup and experiment protocol](rlvr/repair/README.md) for training. It covers
 JetPack, separate policy and Harbor environments, the ARM64 Docker image, and
-reproducible commands. Use a persistent terminal; run one experiment at a time.
+reproducible commands. See also the [release validation procedure](docs/release-validation.md).
 
 Qualification checks repeated base attempts and fresh-input verifier consistency.
 Training then allows 36 groups of four trajectories. Harbor compares base and

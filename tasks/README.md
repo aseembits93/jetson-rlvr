@@ -23,7 +23,7 @@ access. Install Harbor 0.27 in Python 3.12 with `bash rlvr/bootstrap_harbor.sh`.
 Run from the repository root on an idle Jetson:
 
 ```bash
-~/harbor-venv/bin/harbor run --path tasks --agent oracle \
+PYTHONPATH=. ~/harbor-venv/bin/harbor run --path tasks --agent oracle \
   --env rlvr.harbor_environment:JetsonDockerEnvironment \
   --n-concurrent 1 --job-name repair-oracle
 ```

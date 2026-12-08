@@ -19,7 +19,7 @@ repository. Build context is restricted to `environment/`.
 From the repository root on Jetson:
 
 ```bash
-~/harbor-venv/bin/harbor run --path tasks/masked-cumsum --agent oracle \
+PYTHONPATH=. ~/harbor-venv/bin/harbor run --path tasks/masked-cumsum --agent oracle \
   --env rlvr.harbor_environment:JetsonDockerEnvironment \
   --n-concurrent 1 --job-name masked-cumsum-oracle
 ```
