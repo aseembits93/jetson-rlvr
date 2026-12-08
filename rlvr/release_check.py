@@ -107,12 +107,24 @@ async def packages(output):
     write_json(output / "state.json", dict(status="complete", phase="package_checks_finished"))
 
 
+def diagnostic_config(config_path, output):
+    from .repair.environments import SUITE
+
+    config = load_config(config_path)
+    # The published smoke package is a public training example. Keep the
+    # qualification config untouched and create a separate environment config
+    # for this fixed diagnostic; no training or evaluation manifest is opened.
+    config.update(calibration_only=False, environment_suite=SUITE, diagnostic_only=True)
+    path = output / "diagnostic-config.json"
+    write_json(path, config)
+    return path, load_config(path)
+
+
 def policy(config_path, output):
     from .repair.grade import grade
     from .repair.provenance import verify_episode
 
-    config_path = Path(config_path).resolve()
-    config = load_config(config_path)
+    config_path, config = diagnostic_config(Path(config_path).resolve(), output)
 
     def execute(arguments, name):
         write_json(output / "state.json", dict(status="running", phase=name))

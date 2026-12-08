@@ -40,6 +40,8 @@ and runs one real mini-swe-agent episode through the protected grader. The
 synthetic adapter is never supplied to that episode or an RL experiment. The
 agent's score is a recorded observation, not an installation pass threshold.
 These checks do not establish RL improvement.
+The episode uses a separate diagnostic configuration for the fixed public
+package; the supplied qualification configuration remains unchanged.
 
 Inspect each output directory's `state.json`, `summary.json`, and detailed logs.
 Use fresh output paths for retries; failures are preserved. Virtual environments
