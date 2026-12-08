@@ -2,10 +2,11 @@
 
 import argparse
 import asyncio
+import hashlib
 from pathlib import Path
 
 from ..core import read_json, write_json
-from .benchmark import instruction, source, validate_report
+from .benchmark import instruction, partial_control_source, source, validate_report
 from .grade import stage_tests
 
 
@@ -104,6 +105,8 @@ async def trial(
             policy["generation_seed"] != generation_seed
             or policy["adapter"] != adapter
             or policy["system_prompt_version"] != "cuda-repair-v1"
+            or policy.get("config_sha256")
+            != hashlib.sha256(Path(config_path).read_bytes()).hexdigest()
         ):
             raise ValueError("Harbor policy provenance mismatch")
     return report
@@ -135,8 +138,50 @@ async def control(args):
     print(rows, flush=True)
 
 
+async def environment_controls(args):
+    from .environments import instances
+
+    config = read_json(args.config)
+    output = Path(args.output).resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    rows = []
+    for task in config["tasks"]:
+        spec = instances("train", (task,))[0]
+        package = stage(output / task / "task", spec, config["agent_image"])
+        for label, candidate in [
+            ("correct", source(spec, True)),
+            ("partial", partial_control_source(spec)),
+            ("invalid", "// invalid artifact\n"),
+        ]:
+            path = output / task / f"{label}.cu"
+            path.write_text(candidate)
+            report = await trial(
+                package, output / task / "trials", label, 1110000000, diagnostic_source=path
+            )
+            if (
+                (label == "correct" and report["reward"] != 1)
+                or (label == "invalid" and report["reward"] != 0)
+                or (label == "partial" and not 0 < report["reward"] < 1)
+            ):
+                raise ValueError(f"Harbor {task} {label} reward-file control failed")
+            rows.append(
+                dict(
+                    task=task,
+                    instance=spec,
+                    label=label,
+                    reward=report["reward"],
+                    artifact=str(path),
+                    trial=str(output / task / "trials" / label),
+                )
+            )
+            write_json(output / "controls.json", rows)
+            print(rows[-1], flush=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True)
     parser.add_argument("--output", required=True)
-    asyncio.run(control(parser.parse_args()))
+    parser.add_argument("--environment-controls", action="store_true")
+    args = parser.parse_args()
+    asyncio.run(environment_controls(args) if args.environment_controls else control(args))

@@ -34,3 +34,13 @@ for applicable licenses and notices:
 Model weights, CUDA binaries, and dependency source distributions are not
 vendored in this repository. The repository's code license does not replace
 their separate terms.
+
+## Arithmetic operator reference notice
+
+The masked cumulative-sum contract uses independently written CUDA repair
+programs and Python test oracles. The copyright and permission notice supplied
+with an arithmetic reference consulted during development is retained in
+[`licenses/Operator-reference-MIT.txt`](licenses/Operator-reference-MIT.txt):
+Anne Ouyang, Simon Guo, Azalia Mirhoseini; Scaling Intelligence Lab, Stanford
+University (2023). No downloaded dataset or reference source distribution is
+vendored here.

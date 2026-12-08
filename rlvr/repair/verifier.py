@@ -8,7 +8,6 @@ Infrastructure errors leave Harbor reward.txt absent.
 import argparse
 import ctypes
 import json
-import math
 import os
 from pathlib import Path
 import resource
@@ -16,7 +15,16 @@ import signal
 import subprocess
 import tempfile
 
-from .benchmark import VERSION, FAMILIES, cases, digest, policy, read_source, validate_report
+from .benchmark import (
+    VERSION,
+    FAMILIES,
+    cases,
+    digest,
+    outputs_match,
+    policy,
+    read_source,
+    validate_report,
+)
 
 
 def write(path, value):
@@ -157,10 +165,7 @@ def grade(candidate, spec, seed, logs):
                     passed = (
                         code == 0
                         and not timeout
-                        and len(actual) == len(case["expected"])
-                        and all(
-                            math.isfinite(a) and a == b for a, b in zip(actual, case["expected"])
-                        )
+                        and outputs_match(spec["task"], actual, case["expected"])
                     )
                 except ValueError:
                     passed = False

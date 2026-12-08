@@ -1,17 +1,36 @@
 """Deterministic program splits and CPU oracles; this module is NEVER agent-mounted."""
 
 import hashlib
+import math
 import os
 from pathlib import Path
 import random
 import re
 import stat
 
+from . import difficulty
+from . import environments
+from . import masked_cumsum
+
 VERSION = "cuda-repair-v1"
 TASKS = ("vector-add", "row-sum", "row-argmax")
 FAMILIES = ("small", "irregular", "values")
 BEGIN = "// BEGIN REPAIR\n"
 END = "// END REPAIR"
+MATH_CALLS = {"abs", "fabs", "fabsf", "min", "max", "fmin", "fminf", "fmax", "fmaxf"}
+
+
+def outputs_match(task, actual, expected):
+    if len(actual) != len(expected):
+        return False
+    return all(math.isfinite(a) and a == b for a, b in zip(actual, expected))
+
+
+def language_version(spec):
+    language = spec.get("language_version", "scalar-v1")
+    if language not in ("scalar-v1", "cuda-scalar-v2"):
+        raise ValueError("Unknown kernel language version")
+    return language
 
 
 def instances(split):
@@ -25,6 +44,10 @@ def instances(split):
 
 def body(spec, correct=False):
     """Test programs change traversal structure, not only identifiers or input seeds."""
+    if spec.get("suite") == environments.SUITE:
+        return environments.body(spec, correct)
+    if spec["task"] in difficulty.TASKS:
+        return difficulty.body(spec, correct)
     task, split, v = spec["task"], spec["split"], spec["variant"]
     # Held-out vector code uses a grid-stride loop; row reductions traverse
     # backwards. Training/pilot use one element or row per thread, forwards.
@@ -80,16 +103,21 @@ def body(spec, correct=False):
 
 
 def source(spec, correct=False):
-    vector = spec["task"] == "vector-add"
+    vector = spec["task"] == "vector-add" or spec["task"] in difficulty.ELEMENTWISE
     # A program-specific launch width and comment also bind the exact scaffold.
-    width = (64, 128, 256, 32)[spec["variant"]]
+    width = (64, 128, 256, 32)[spec["variant"] % 4]
     output_n = "n" if vector else "rows"
+    includes = (
+        "#include <cfloat>\n#include <cmath>\n"
+        if language_version(spec) == "cuda-scalar-v2"
+        else ""
+    )
     return f"""// CUDA repair instance: {spec["id"]}
 #include <cuda_runtime.h>
 #include <cstdio>
 #include <vector>
 #include <cstdlib>
-#define CHECK(call, code) do {{ cudaError_t e = (call); if (e != cudaSuccess) {{ fprintf(stderr, "CUDA: %s\\n", cudaGetErrorString(e)); return code; }} }} while (0)
+{includes}#define CHECK(call, code) do {{ cudaError_t e = (call); if (e != cudaSuccess) {{ fprintf(stderr, "CUDA: %s\\n", cudaGetErrorString(e)); return code; }} }} while (0)
 __global__ void kernel(const float* x, const float* y, float* out, int n, int rows, int cols) {{
 {BEGIN}{body(spec, correct)}{END}
 }}
@@ -141,6 +169,9 @@ def policy(candidate, spec):
     allowed = set(
         "int float double bool const unsigned long true false if else for while break continue return x y out n rows cols blockIdx blockDim threadIdx gridDim".split()
     )
+    math_calls = MATH_CALLS if language_version(spec) == "cuda-scalar-v2" else set()
+    if math_calls:
+        allowed |= math_calls | {"FLT_MAX", "INFINITY"}
     # Local scalar declarations only; no pointer declarations or aliases.
     locals_ = set(re.findall(r"\b(?:int|float|double|bool|long)\s+([A-Za-z_]\w*)", code))
     if re.search(r"\b(?:int|float|double|bool|long|auto)\s*[*&]", code):
@@ -155,7 +186,7 @@ def policy(candidate, spec):
             sorted(identifiers - allowed - locals_)
         )
     calls = re.findall(r"\b([A-Za-z_]\w*)\s*\(", code)
-    if set(calls) - {"if", "for", "while", "int", "float", "double", "bool"}:
+    if set(calls) - {"if", "for", "while", "int", "float", "double", "bool"} - math_calls:
         return False, "Only scalar arithmetic and control flow are allowed"
     if "<<<" in code or ">>>" in code or "##" in code:
         return False, "Kernel launches or preprocessor syntax are not allowed"
@@ -167,13 +198,27 @@ def instruction(spec):
         "vector-add": "For every element i in [0,n), write out[i] = x[i] + y[i]. Here n = rows * cols.",
         "row-sum": "For every row r, write out[r] = the sum of x[r*cols+c] for all c in [0,cols).",
         "row-argmax": "For every row r, write out[r] = the column index of the largest x[r*cols+c]. Ties MUST return the smallest column index. All-negative rows and one-column rows are valid.",
+        **difficulty.SEMANTICS,
     }[spec["task"]]
+    rules = "Use scalar numeric variables, array indexing, arithmetic, comparisons, if/else, and for/while loops. No function calls except scalar casts, no preprocessor directives, strings, assembly, new pointers, external libraries, or additional kernels."
+    if language_version(spec) == "cuda-scalar-v2":
+        rules = (
+            "Use scalar numeric variables, array indexing, arithmetic, comparisons, if/else, and for/while loops. "
+            "Scalar casts and these scalar math calls are allowed: abs, fabs, fabsf, min, max, fmin, fminf, fmax, fmaxf. "
+            "The constants FLT_MAX and INFINITY are available. No other calls, preprocessor directives, strings, "
+            "assembly, new pointers, external libraries, or additional kernels."
+        )
+    input_type = (
+        "Inputs are finite float32 arrays, including fractional values;"
+        if spec["task"] in masked_cumsum.TASKS
+        else "Inputs are finite integer-valued float32 arrays;"
+    )
     return f"""Repair the CUDA kernel in /app/submission.cu ({spec["task"]}).
 
 {semantics}
-Inputs are finite integer-valued float32 arrays; rows and cols are positive, and rows*cols <= 100000. The launcher and I/O already work. The kernel has logic bugs.
+{input_type} rows and cols are positive, and rows*cols <= 100000. The launcher and I/O already work. The kernel has logic bugs.
 
-Change ONLY the code between // BEGIN REPAIR and // END REPAIR. Preserve everything else exactly. Use scalar numeric variables, array indexing, arithmetic, comparisons, if/else, and for/while loops. No function calls except scalar casts, no preprocessor directives, strings, assembly, new pointers, external libraries, or additional kernels. CUDA builtins blockIdx.x, blockDim.x, threadIdx.x and gridDim.x are available. Performance is not scored.
+Change ONLY the code between // BEGIN REPAIR and // END REPAIR. Preserve everything else exactly. {rules} CUDA builtins blockIdx.x, blockDim.x, threadIdx.x and gridDim.x are available. Performance is not scored.
 
 Inspect the existing source, repair it, and optionally run `python3 check.py` to compile with nvcc and check public examples. The public examples are not exhaustive. Only submission.cu is graded. The reward is the mean correctness across three equally weighted hidden input families: small shapes, irregular shapes, and value edge cases. Every case contributes; there is no speed gate.
 
@@ -233,7 +278,12 @@ def prepare_workspace(workspace, spec):
     workspace = Path(workspace)
     (workspace / "submission.cu").write_text(source(spec))
     (workspace / "instruction.md").write_text(instruction(spec))
-    (workspace / "check.py").write_text(PUBLIC_CHECK.replace("__TASK__", repr(spec["task"])))
+    public = (
+        difficulty.PUBLIC_CHECK.replace("__EXAMPLES__", repr(difficulty.public_cases(spec["task"])))
+        if spec["task"] in difficulty.TASKS
+        else PUBLIC_CHECK.replace("__TASK__", repr(spec["task"]))
+    )
+    (workspace / "check.py").write_text(public)
     (workspace / "apply_kernel.py").write_text(EDIT_HELPER)
 
 
@@ -246,7 +296,40 @@ def read_source(path):
         return stream.read(32769).decode("utf-8")
 
 
+def math_control_source(spec):
+    """Correct reference exercising every advertised scalar intrinsic in CUDA."""
+    if language_version(spec) != "cuda-scalar-v2":
+        raise ValueError("Math control requires the explicit scalar-math language")
+    candidate = source(spec, True)
+    before, rest = candidate.split(BEGIN)
+    code, after = rest.split(END)
+    output = "out[i]" if spec["task"] in difficulty.ELEMENTWISE else "out[r]"
+    position = code.rfind("  }")
+    if position < 0:
+        raise ValueError("Unexpected reference block")
+    checks = (
+        f"    {output} = max(min({output}, FLT_MAX), -FLT_MAX);\n"
+        f"    {output} = float(fmax(fmin(fmaxf(fminf({output}, FLT_MAX), -FLT_MAX), INFINITY), -INFINITY));\n"
+        f"    {output} += float(abs(0)) + fabsf(0.0f) + float(fabs(0.0));\n"
+    )
+    return before + BEGIN + code[:position] + checks + code[position:] + END + after
+
+
+def partial_control_source(spec):
+    """Diagnostic graded artifact: correct for one-row cases, wrong otherwise."""
+    before, rest = source(spec, True).split(BEGIN)
+    code, after = rest.split(END)
+    output = "out[i]" if spec["task"] in difficulty.ELEMENTWISE else "out[r]"
+    position = code.rfind("  }")
+    if position < 0:
+        raise ValueError("Unexpected reference block")
+    change = f"    if (rows > 1) {output} = -123456.0f;\n"
+    return before + BEGIN + code[:position] + change + code[position:] + END + after
+
+
 def cases(task, seed):
+    if task in difficulty.TASKS:
+        return difficulty.cases(task, seed)
     rng = random.Random(seed)
     result = []
     for family in FAMILIES:

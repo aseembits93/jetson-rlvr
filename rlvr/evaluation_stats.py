@@ -16,8 +16,10 @@ def wilson(successes, total):
     return [max(0.0, center - margin), min(1.0, center + margin)]
 
 
-def interval(deltas_by_task, seed=73021, repeats=10000):
-    if any(len(values) < 2 for values in deltas_by_task.values()):
+def interval(deltas_by_task, seed=73021, repeats=10000, confidence=0.95):
+    if not 0 < confidence < 1:
+        raise ValueError("Confidence must be strictly between zero and one")
+    if not deltas_by_task or any(len(values) < 2 for values in deltas_by_task.values()):
         return None
     rng = random.Random(seed)
     draws = sorted(
@@ -32,7 +34,8 @@ def interval(deltas_by_task, seed=73021, repeats=10000):
         low = math.floor(position)
         return draws[low] + (draws[min(low + 1, len(draws) - 1)] - draws[low]) * (position - low)
 
-    return [quantile(0.025), quantile(0.975)]
+    tail = (1 - confidence) / 2
+    return [quantile(tail), quantile(1 - tail)]
 
 
 def summarize(records, tasks, pairs):

@@ -22,6 +22,14 @@ def main():
     spec = read_json(args.spec)
     if config["reward_mode"] != "cuda-repair-v1" or spec["task"] not in config["tasks"]:
         raise ValueError("Repair instance/config mismatch")
+    if config.get("environment_suite"):
+        from .environments import validate_spec
+
+        validate_spec(spec)
+    if config.get("calibration_only") and spec["split"] != "calibration":
+        raise ValueError("Calibration cannot query training or held-out programs")
+    if spec.get("language_version", "scalar-v1") != config.get("language_version", "scalar-v1"):
+        raise ValueError("Kernel language differs from policy configuration")
     episode(
         config,
         Path(args.config).resolve(),

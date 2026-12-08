@@ -12,7 +12,7 @@ from torch.overrides import TorchFunctionMode
 from torch.utils._python_dispatch import TorchDispatchMode
 
 # CUTLASS/CuTe C++ embedded in a CUDA extension is allowed. These are Python
-# kernel DSL/compiler imports, including the families forbidden by KernelBench-CUDA.
+# kernel DSL/compiler imports prohibited by this benchmark policy.
 _FORBIDDEN_DSL = (
     "triton", "triton_kernels", "tilelang", "thunderkittens", "tk",
     "cutlass", "cute", "numba", "jax", "jaxlib", "taichi", "warp",

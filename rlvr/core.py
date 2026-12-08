@@ -30,9 +30,27 @@ def write_json(path, value):
 def load_config(path):
     config = read_json(path)
     repair = config.get("reward_mode") == "cuda-repair-v1"
-    allowed = ("vector-add", "row-sum", "row-argmax") if repair else TASKS
+    if repair:
+        from .repair.benchmark import TASKS as repair_tasks
+        from .repair.difficulty import TASKS as calibration_tasks
+        from .repair.environments import SUITE as environment_suite, FAULTS
+
+        if config.get("environment_suite"):
+            if (
+                config["environment_suite"] != environment_suite
+                or config.get("calibration_only")
+                or config.get("language_version") != "cuda-scalar-v2"
+            ):
+                raise ValueError("Invalid frozen environment configuration")
+            allowed = tuple(FAULTS)
+        else:
+            allowed = repair_tasks + (calibration_tasks if config.get("calibration_only") else ())
+    else:
+        allowed = TASKS
     if not config["tasks"] or any(t not in allowed for t in config["tasks"]):
         raise ValueError("Tasks do not match the configured benchmark")
+    if len(config["tasks"]) != len(set(config["tasks"])):
+        raise ValueError("Tasks must be unique")
     if config["group_size"] < 2 or config["steps"] < 1:
         raise ValueError("Need at least two samples per group and one step")
     for key in (

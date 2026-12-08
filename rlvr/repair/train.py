@@ -12,6 +12,7 @@ from ..core import ROOT, advantages, read_json, write_json
 from ..run import check_memory
 from .benchmark import VERSION, instances, source, validate_report
 from .grade import grade
+from .provenance import verify_episode
 
 
 def file_hash(path):
@@ -25,7 +26,6 @@ def file_hash(path):
 def code_hashes():
     names = [
         "core.py",
-        "runtime.py",
         "mini_rollout.py",
         "model.py",
         "worker.py",
@@ -33,19 +33,16 @@ def code_hashes():
         "harbor_agent.py",
         "harbor_environment.py",
         "evaluation_stats.py",
+        "runtime.py",
+        "configure.py",
     ]
     paths = [ROOT / "rlvr" / name for name in names] + sorted((ROOT / "rlvr/repair").glob("*.py"))
     return {str(p.relative_to(ROOT)): file_hash(p) for p in paths}
 
 
-def freeze(config, output, pilot):
-    output = Path(output).resolve()
-    output.mkdir(parents=True, exist_ok=False)
-    summary = read_json(Path(pilot) / "summary.json")
-    if not summary["useful_signal"]:
-        raise ValueError("Pilot has no useful reward variation; redesign before training")
-    cfg = read_json(config)
-    # Pin runtime/base cache before the first RL update or held-out model query.
+def pin_base(cfg):
+    """Bind the immutable image and actual NF4 files before an experiment."""
+    cfg = dict(cfg)
     import importlib.metadata as md
 
     identity = dict(
@@ -66,6 +63,22 @@ def freeze(config, output, pilot):
     ).strip()
     if image != cfg["agent_image"]:
         raise ValueError("Use an immutable image ID")
+    files = {str(p): file_hash(p) for p in sorted(cache.iterdir()) if p.is_file()}
+    return cfg, identity, files
+
+
+def freeze(config, output, pilot):
+    cfg = read_json(config)
+    if cfg.get("calibration_only"):
+        raise ValueError("Difficulty calibration has no frozen training/evaluation split")
+    if cfg.get("environment_suite"):
+        raise ValueError("Use the qualified-environment experiment handoff")
+    summary = read_json(Path(pilot) / "summary.json")
+    if not summary["useful_signal"]:
+        raise ValueError("Legacy pilot has no useful reward variation; redesign before training")
+    output = Path(output).resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    cfg, identity, base_files = pin_base(cfg)
     write_json(output / "config.json", cfg)
     by_task = {task: [s for s in instances("train") if s["task"] == task] for task in cfg["tasks"]}
     groups = []
@@ -104,9 +117,9 @@ def freeze(config, output, pilot):
         pilot_path=str(Path(pilot).resolve()),
         pilot_summary=summary,
         checkpoint_selection=f"last verified RL update at fixed {cfg['steps']}-group budget or {cfg['zero_variance_patience']} consecutive zero-variance groups",
-        base_cache_files={str(p): file_hash(p) for p in sorted(cache.iterdir()) if p.is_file()},
+        base_cache_files=base_files,
         base_identity=identity,
-        mini_version=md.version("mini-swe-agent"),
+        mini_version=importlib.metadata.version("mini-swe-agent"),
         program_hashes={
             s["id"]: hashlib.sha256(source(s).encode()).hexdigest()
             for split in ("pilot", "train", "test")
@@ -197,6 +210,9 @@ def train(output):
                     check=True,
                 )
             sample = read_json(episode / "sample.json")
+            verify_episode(
+                sample, read_json(episode / "trajectory.json"), cfg, seed, state["adapter"]
+            )
             candidate = sample["source"] or "// invalid artifact\n"
             state["phase"] = "grade"
             write_json(output / "state.json", state)

@@ -28,6 +28,10 @@ def prepare(template, output, *, image=None, policy_interpreter=None, harbor_int
     # the system Python and silently lose the CUDA packages installed in it.
     config["policy_python"] = str(interpreter)
     config["harbor_python"] = harbor_python(config, harbor_interpreter)
+    if config.get("calibration_only") or config.get("environment_suite"):
+        lock = Path.home() / ".cache/rlvr/jetson-repair-gpu.lock"
+        lock.parent.mkdir(parents=True, exist_ok=True)
+        config["gpu_lock_path"] = str(lock)
     write_json(output, config)
     return config
 

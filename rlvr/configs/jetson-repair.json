@@ -2,12 +2,12 @@
   "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
   "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
   "tasks": [
-    "vector-add",
-    "row-sum",
-    "row-argmax"
+    "masked-row-argmax",
+    "row-prefix-max",
+    "masked-cumsum"
   ],
   "group_size": 4,
-  "steps": 12,
+  "steps": 36,
   "max_prompt_tokens": 4096,
   "max_new_tokens": 1024,
   "temperature": 0.8,
@@ -36,5 +36,9 @@
   "agent_command_timeout_seconds": 180,
   "observation_char_limit": 4000,
   "system_prompt_version": "cuda-repair-v1",
-  "agent_image": "rlvr-grader:jetson"
+  "agent_image": "rlvr-grader:jetson",
+  "calibration_only": true,
+  "calibration_suite": "repair-calibration-v4",
+  "calibration_seed_offset": 110000000,
+  "language_version": "cuda-scalar-v2"
 }

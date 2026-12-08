@@ -16,7 +16,16 @@ def stage_tests(path, spec):
     package = path / "rlvr" / "repair"
     package.mkdir(parents=True)
     (package.parent / "__init__.py").write_text("")
-    for name in ("__init__.py", "benchmark.py", "verifier.py"):
+    for name in (
+        "__init__.py",
+        "benchmark.py",
+        "difficulty.py",
+        "argmax.py",
+        "prefix_max.py",
+        "masked_cumsum.py",
+        "environments.py",
+        "verifier.py",
+    ):
         shutil.copyfile(ROOT / "rlvr/repair" / name, package / name)
     write_json(path / "instance.json", spec)
     (path / "test.sh").write_text(

@@ -1,6 +1,7 @@
 """Harbor adapter for the same local mini-swe-agent loop used in training."""
 
 import asyncio
+import hashlib
 import os
 from pathlib import Path
 import signal
@@ -138,6 +139,19 @@ class MiniQLoRAAgent(BaseAgent):
             system_prompt_version=self.config.get("system_prompt_version", "v1"),
             artifact_valid=artifact_valid,
             exit_status=sample["exit_status"],
+            config_sha256=hashlib.sha256(self.config_path.read_bytes()).hexdigest(),
+            model=self.config["model"],
+            revision=self.config["revision"],
+            policy_budget={
+                key: self.config[key]
+                for key in (
+                    "agent_step_limit",
+                    "agent_wall_time_seconds",
+                    "max_prompt_tokens",
+                    "max_new_tokens",
+                    "temperature",
+                )
+            },
         )
         write_json(self.logs_dir / "policy.json", context.metadata)
 

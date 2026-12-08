@@ -71,6 +71,8 @@ def turn(args, config):
 
 
 def update(args, config):
+    if config.get("calibration_only"):
+        raise ValueError("Calibration-only configurations cannot perform optimizer updates")
     import torch
     from .model import clipped_loss, completion_logps, load, memory, save
 
@@ -101,12 +103,11 @@ def update(args, config):
     max_logprob_difference = 0.0
     for sample, advantage in zip(group["samples"], scores):
         if not sample["turns"]:
-            if sample["reward"] != 0 or sample.get("exit_status") not in (
-                "TimeExceeded",
-                "LimitsExceeded",
-            ):
+            if sample.get("exit_status") not in ("TimeExceeded", "LimitsExceeded"):
                 raise ValueError("Missing assistant trajectory for a non-timeout sample")
-            continue  # A first-query budget timeout produced no completed action.
+            # A first-query timeout has no sampled tokens to differentiate. A
+            # partially correct repair starter can still earn a verified reward.
+            continue
         for turn, weight in zip(sample["turns"], trajectory_weights(sample["turns"])):
             if len(turn["old_logps"]) != len(turn["completion_ids"]):
                 raise ValueError("Missing behavior policy log probabilities")
