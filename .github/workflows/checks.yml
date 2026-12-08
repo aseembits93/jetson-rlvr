@@ -29,4 +29,7 @@ jobs:
       - run: ruff check rlvr
       - run: ruff format --check rlvr
       - name: Check shell syntax
-        run: bash -n rlvr/bootstrap_jetson.sh rlvr/bootstrap_harbor.sh rlvr/env.sh
+        run: |
+          for check_script in rlvr/bootstrap_jetson.sh rlvr/bootstrap_harbor.sh rlvr/env.sh; do
+            bash -n "$check_script"
+          done
