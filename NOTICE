@@ -2,3 +2,7 @@ Jetson RLVR
 Copyright 2026 Aseem Saxena and contributors.
 
 See THIRD_PARTY.md for the retained arithmetic operator reference notice.
+
+The released duration-study adapter is Built with Qwen.
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+Adapter weights are modified by RL fine-tuning; see the bundled model card and Qwen license.

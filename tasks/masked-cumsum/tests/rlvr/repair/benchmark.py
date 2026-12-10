@@ -44,6 +44,10 @@ def instances(split):
 
 def body(spec, correct=False):
     """Test programs change traversal structure, not only identifiers or input seeds."""
+    if spec.get("suite") == "cuda-learning-v1":
+        from ..learning.tasks import body as learning_body
+
+        return learning_body(spec, correct)
     if spec.get("suite") == environments.SUITE:
         return environments.body(spec, correct)
     if spec["task"] in difficulty.TASKS:

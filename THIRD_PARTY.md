@@ -15,8 +15,14 @@ for applicable licenses and notices:
   [PEFT](https://github.com/huggingface/peft), and [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes)
 - NVIDIA CUDA / JetPack and the NVIDIA L4T container image, under NVIDIA's terms.
 
-Model weights, CUDA binaries, and dependency source distributions are not
-vendored in this repository. The repository's code license does not replace
+The pinned Qwen2.5-Coder-3B-Instruct model uses the
+[Qwen Research License](licenses/Qwen-Research.txt), which permits research and
+evaluation use and requires a separate license for commercial use. The released
+LoRA adapter is **Built with Qwen** and carries that agreement and the required
+attribution notice. The Apache-2.0 code license does not grant commercial model rights.
+
+Base model weights, CUDA binaries, and dependency source distributions are not
+vendored in this repository. Adapter weights are a separate release asset. The repository's code license does not replace
 their separate terms.
 
 ## Arithmetic operator reference notice

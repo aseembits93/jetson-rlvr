@@ -1,0 +1,1666 @@
+[
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 0,
+      "id": "learning-test-masked-row-argmax-0",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        0,
+        4
+      ]
+    },
+    "input_seed": 2936121000,
+    "generation_seed": 2926121000,
+    "reward": 0.75,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "6e7bc10ae1389b4a11b470e24a53eaeb0b507c0687a73a10f190773fc1c2248d",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.319531622000795,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 0,
+      "id": "learning-test-masked-row-argmax-0",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        0,
+        4
+      ]
+    },
+    "input_seed": 2936122009,
+    "generation_seed": 2926122009,
+    "reward": 0.7083333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "6e7bc10ae1389b4a11b470e24a53eaeb0b507c0687a73a10f190773fc1c2248d",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.231897846999345,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 0,
+      "id": "learning-test-masked-row-argmax-0",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        0,
+        4
+      ]
+    },
+    "input_seed": 2936123018,
+    "generation_seed": 2926123018,
+    "reward": 0.7916666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "6e7bc10ae1389b4a11b470e24a53eaeb0b507c0687a73a10f190773fc1c2248d",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.12068179900234,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 0,
+      "id": "learning-test-masked-row-argmax-0",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        0,
+        4
+      ]
+    },
+    "input_seed": 2936124027,
+    "generation_seed": 2926124027,
+    "reward": 0.7916666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "6e7bc10ae1389b4a11b470e24a53eaeb0b507c0687a73a10f190773fc1c2248d",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.675983146000362,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 1,
+      "id": "learning-test-masked-row-argmax-1",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936131007,
+    "generation_seed": 2926131007,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "803603d5e603adc56f98b1fce195dd000ed070ee21facb1f3133e58ecb932b61",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.311284628995054,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 1,
+      "id": "learning-test-masked-row-argmax-1",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936132016,
+    "generation_seed": 2926132016,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "803603d5e603adc56f98b1fce195dd000ed070ee21facb1f3133e58ecb932b61",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.54958858500322,
+    "generated_tokens": 19
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 1,
+      "id": "learning-test-masked-row-argmax-1",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936133025,
+    "generation_seed": 2926133025,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "803603d5e603adc56f98b1fce195dd000ed070ee21facb1f3133e58ecb932b61",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.014346181000292,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 1,
+      "id": "learning-test-masked-row-argmax-1",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936134034,
+    "generation_seed": 2926134034,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "803603d5e603adc56f98b1fce195dd000ed070ee21facb1f3133e58ecb932b61",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 16.482191488001263,
+    "generated_tokens": 15
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 2,
+      "id": "learning-test-masked-row-argmax-2",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936141014,
+    "generation_seed": 2926141014,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "35784d81cc47116ef2e930a1a28a83fd516c324c49d37483b117116a9a9b9f1b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.174949412001297,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 2,
+      "id": "learning-test-masked-row-argmax-2",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936142023,
+    "generation_seed": 2926142023,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "35784d81cc47116ef2e930a1a28a83fd516c324c49d37483b117116a9a9b9f1b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.124963759997627,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 2,
+      "id": "learning-test-masked-row-argmax-2",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936143032,
+    "generation_seed": 2926143032,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "35784d81cc47116ef2e930a1a28a83fd516c324c49d37483b117116a9a9b9f1b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.41679095800646,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 2,
+      "id": "learning-test-masked-row-argmax-2",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936144041,
+    "generation_seed": 2926144041,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "35784d81cc47116ef2e930a1a28a83fd516c324c49d37483b117116a9a9b9f1b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.229679793003015,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 3,
+      "id": "learning-test-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "input_seed": 2936151021,
+    "generation_seed": 2926151021,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "2326ba474a0b994714ee2bc4ae86d08cba932c07fa9bed101ed7e4262e52a53b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.17861454800004,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 3,
+      "id": "learning-test-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "input_seed": 2936152030,
+    "generation_seed": 2926152030,
+    "reward": 0.625,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "2326ba474a0b994714ee2bc4ae86d08cba932c07fa9bed101ed7e4262e52a53b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.155341294994287,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 3,
+      "id": "learning-test-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "input_seed": 2936153039,
+    "generation_seed": 2926153039,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "2326ba474a0b994714ee2bc4ae86d08cba932c07fa9bed101ed7e4262e52a53b",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.46080446200358,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 3,
+      "id": "learning-test-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "input_seed": 2936154048,
+    "generation_seed": 2926154048,
+    "reward": 0.3333333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "79fb150a2d1dd742f3189315546a5d576ecac937973f40e5051b7b364a97ea03",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.004058110003825,
+    "generated_tokens": 21
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 4,
+      "id": "learning-test-masked-row-argmax-4",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "input_seed": 2936161028,
+    "generation_seed": 2926161028,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "a6410ec0c8d7af7531e1095aea6dc1bd0569a730e28eab761740f652f00b21dc",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.81998983300582,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 4,
+      "id": "learning-test-masked-row-argmax-4",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "input_seed": 2936162037,
+    "generation_seed": 2926162037,
+    "reward": 0.3333333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "a6410ec0c8d7af7531e1095aea6dc1bd0569a730e28eab761740f652f00b21dc",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 25.416107789998932,
+    "generated_tokens": 50
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 4,
+      "id": "learning-test-masked-row-argmax-4",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "input_seed": 2936163046,
+    "generation_seed": 2926163046,
+    "reward": 0.4166666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "a6410ec0c8d7af7531e1095aea6dc1bd0569a730e28eab761740f652f00b21dc",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.650075393001316,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 4,
+      "id": "learning-test-masked-row-argmax-4",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "input_seed": 2936164055,
+    "generation_seed": 2926164055,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "a6410ec0c8d7af7531e1095aea6dc1bd0569a730e28eab761740f652f00b21dc",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.62358457499795,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 5,
+      "id": "learning-test-masked-row-argmax-5",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936171035,
+    "generation_seed": 2926171035,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "687725c704b473695dc86b5e8db3ac92f75dae329c7fdb116427b7905d5aee75",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.53380597899377,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 5,
+      "id": "learning-test-masked-row-argmax-5",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936172044,
+    "generation_seed": 2926172044,
+    "reward": 0.625,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "687725c704b473695dc86b5e8db3ac92f75dae329c7fdb116427b7905d5aee75",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.702930300001753,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 5,
+      "id": "learning-test-masked-row-argmax-5",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936173053,
+    "generation_seed": 2926173053,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "687725c704b473695dc86b5e8db3ac92f75dae329c7fdb116427b7905d5aee75",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.737873702004435,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 5,
+      "id": "learning-test-masked-row-argmax-5",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936174062,
+    "generation_seed": 2926174062,
+    "reward": 0.6666666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "687725c704b473695dc86b5e8db3ac92f75dae329c7fdb116427b7905d5aee75",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.787168896000367,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 6,
+      "id": "learning-test-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936181042,
+    "generation_seed": 2926181042,
+    "reward": 0.2916666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "b95a05baf0b17a7788d199acb7dcc2c6263b2e702a53adfd2c06709f5614d281",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.88113736899686,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 6,
+      "id": "learning-test-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936182051,
+    "generation_seed": 2926182051,
+    "reward": 0.2916666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "db5b5e7dfbfe01b61639c5a36109c054fed4f45a2a96cdd43d342cc81a20de89",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 16.276024632999906,
+    "generated_tokens": 15
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 6,
+      "id": "learning-test-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936183060,
+    "generation_seed": 2926183060,
+    "reward": 0.625,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "1c19007301f300c3edc89a1370fa254a2080edf1864841301b1893a674cef67f",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 21.756877343999804,
+    "generated_tokens": 37
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 6,
+      "id": "learning-test-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936184069,
+    "generation_seed": 2926184069,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "1c19007301f300c3edc89a1370fa254a2080edf1864841301b1893a674cef67f",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 21.01567367700045,
+    "generated_tokens": 33
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 7,
+      "id": "learning-test-masked-row-argmax-7",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        1
+      ]
+    },
+    "input_seed": 2936191049,
+    "generation_seed": 2926191049,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "8fbb48b437f74e465e21ffa4f63795cb5896a705e5e1ddfd938634a30720f3db",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.050475383999583,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 7,
+      "id": "learning-test-masked-row-argmax-7",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        1
+      ]
+    },
+    "input_seed": 2936192058,
+    "generation_seed": 2926192058,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "8fbb48b437f74e465e21ffa4f63795cb5896a705e5e1ddfd938634a30720f3db",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 32.36527685599867,
+    "generated_tokens": 81
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 7,
+      "id": "learning-test-masked-row-argmax-7",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        1
+      ]
+    },
+    "input_seed": 2936193067,
+    "generation_seed": 2926193067,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "8fbb48b437f74e465e21ffa4f63795cb5896a705e5e1ddfd938634a30720f3db",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 23.366051678000076,
+    "generated_tokens": 43
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 7,
+      "id": "learning-test-masked-row-argmax-7",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        1
+      ]
+    },
+    "input_seed": 2936194076,
+    "generation_seed": 2926194076,
+    "reward": 0.2916666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "fa36bb696a58e0c93e2fa9571c52d71cadbeb63509bf64429e6f651a56ea13db",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 20.932609866002167,
+    "generated_tokens": 32
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 8,
+      "id": "learning-test-masked-row-argmax-8",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936201056,
+    "generation_seed": 2926201056,
+    "reward": 0.4166666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "4c6872babb004b9335a3a0b98aa53d534eabb08d01fe72457650ffda668b7f03",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.323702888999833,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 8,
+      "id": "learning-test-masked-row-argmax-8",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936202065,
+    "generation_seed": 2926202065,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "4c6872babb004b9335a3a0b98aa53d534eabb08d01fe72457650ffda668b7f03",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 26.70376960899739,
+    "generated_tokens": 57
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 8,
+      "id": "learning-test-masked-row-argmax-8",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936203074,
+    "generation_seed": 2926203074,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "4c6872babb004b9335a3a0b98aa53d534eabb08d01fe72457650ffda668b7f03",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.02113819099759,
+    "generated_tokens": 17
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 8,
+      "id": "learning-test-masked-row-argmax-8",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936204083,
+    "generation_seed": 2926204083,
+    "reward": 0.125,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "29385c4c91d65a31c80a125dfa8ce750d43d844dc9595a1b4e8ae01382a359a8",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 22.19462350699905,
+    "generated_tokens": 39
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 9,
+      "id": "learning-test-masked-row-argmax-9",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936211063,
+    "generation_seed": 2926211063,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "ac32bd9ccfc600caf282ef576c5dfa30c7241e189ddd04ba5d7044a0c7a4db8a",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 16.767619949001528,
+    "generated_tokens": 16
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 9,
+      "id": "learning-test-masked-row-argmax-9",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936212072,
+    "generation_seed": 2926212072,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "e1066e3e31cf672fcb21c5814a342fafaa72fc1afce3222aad3339a8af684526",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 26.916417913998885,
+    "generated_tokens": 57
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 9,
+      "id": "learning-test-masked-row-argmax-9",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936213081,
+    "generation_seed": 2926213081,
+    "reward": 0.3333333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "ac32bd9ccfc600caf282ef576c5dfa30c7241e189ddd04ba5d7044a0c7a4db8a",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.002957536002214,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 9,
+      "id": "learning-test-masked-row-argmax-9",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936214090,
+    "generation_seed": 2926214090,
+    "reward": 0.3333333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "ac32bd9ccfc600caf282ef576c5dfa30c7241e189ddd04ba5d7044a0c7a4db8a",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 16.471348400998977,
+    "generated_tokens": 15
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 10,
+      "id": "learning-test-masked-row-argmax-10",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        2
+      ]
+    },
+    "input_seed": 2936221070,
+    "generation_seed": 2926221070,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "3f6d64a8c50b26cf796f1a41c9cf4c653c49e4a0d17ebe7f002631777b10622c",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.32593555100175,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 10,
+      "id": "learning-test-masked-row-argmax-10",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        2
+      ]
+    },
+    "input_seed": 2936222079,
+    "generation_seed": 2926222079,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "3f6d64a8c50b26cf796f1a41c9cf4c653c49e4a0d17ebe7f002631777b10622c",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 19.10580777299765,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 10,
+      "id": "learning-test-masked-row-argmax-10",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        2
+      ]
+    },
+    "input_seed": 2936223088,
+    "generation_seed": 2926223088,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "3f6d64a8c50b26cf796f1a41c9cf4c653c49e4a0d17ebe7f002631777b10622c",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.170144823001465,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 10,
+      "id": "learning-test-masked-row-argmax-10",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        0,
+        2
+      ]
+    },
+    "input_seed": 2936224097,
+    "generation_seed": 2926224097,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "3f6d64a8c50b26cf796f1a41c9cf4c653c49e4a0d17ebe7f002631777b10622c",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.742733175000467,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 11,
+      "id": "learning-test-masked-row-argmax-11",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936231077,
+    "generation_seed": 2926231077,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "f23ddf8db28d64c9bae51c46ac2604ad3a080c7739830f4027250e92eb7214ef",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 17.50746128099854,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 11,
+      "id": "learning-test-masked-row-argmax-11",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936232086,
+    "generation_seed": 2926232086,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "b87bf6a925742ec82d9e374ad8b2dd473e540321d0a3d6d323003e9077e921fa",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 20.777827461002744,
+    "generated_tokens": 33
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 11,
+      "id": "learning-test-masked-row-argmax-11",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936233095,
+    "generation_seed": 2926233095,
+    "reward": 0.4166666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "828b4787bcdb83b36eb33c23cf5e04b04e02e599eaea6f0bd3fdd04dee7005b2",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.891250320994004,
+    "generated_tokens": 21
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 11,
+      "id": "learning-test-masked-row-argmax-11",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "forward",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936234104,
+    "generation_seed": 2926234104,
+    "reward": 0.625,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "b87bf6a925742ec82d9e374ad8b2dd473e540321d0a3d6d323003e9077e921fa",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 21.10106519299734,
+    "generated_tokens": 33
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 12,
+      "id": "learning-test-masked-row-argmax-12",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936241084,
+    "generation_seed": 2926241084,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "7c7aab5ec2910e8271973fd124933a9d955b210e1d3d5ce929c60f15c63ab424",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 18.17844006299856,
+    "generated_tokens": 21
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 12,
+      "id": "learning-test-masked-row-argmax-12",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936242093,
+    "generation_seed": 2926242093,
+    "reward": 0.20833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "c16ba82d3028d838db7abffd0835bf523bc3f2d66fd4f6feed855334fc850ff5",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.22603330900165,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 12,
+      "id": "learning-test-masked-row-argmax-12",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936243102,
+    "generation_seed": 2926243102,
+    "reward": 0.2916666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "d25ed0d76ed9c89a76a94bbf956648f6f8f0e562f7e2aab68a6e0445a03e14e4",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.467032610999013,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 12,
+      "id": "learning-test-masked-row-argmax-12",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936244111,
+    "generation_seed": 2926244111,
+    "reward": 0.25,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "fa931fcf764575658fc410893beeb3a913fae42076d2ad3f07b2f57f568ed932",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 22.9653516019971,
+    "generated_tokens": 41
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 13,
+      "id": "learning-test-masked-row-argmax-13",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936251091,
+    "generation_seed": 2926251091,
+    "reward": 0.5416666666666666,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "da71176f230b440e3436194572d5d3215c79e2cdb72aeb7bcbcce44d14f00e93",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 23.56420960700052,
+    "generated_tokens": 44
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 13,
+      "id": "learning-test-masked-row-argmax-13",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936252100,
+    "generation_seed": 2926252100,
+    "reward": 0.4583333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "dbea92a07cc4e9acc5fb87952628601484a0ec5e617b7fd493de8a60aaff5687",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.291803963002167,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 13,
+      "id": "learning-test-masked-row-argmax-13",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936253109,
+    "generation_seed": 2926253109,
+    "reward": 0.4166666666666667,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "dbea92a07cc4e9acc5fb87952628601484a0ec5e617b7fd493de8a60aaff5687",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 16.802619432004576,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 13,
+      "id": "learning-test-masked-row-argmax-13",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        2,
+        3
+      ]
+    },
+    "input_seed": 2936254118,
+    "generation_seed": 2926254118,
+    "reward": 0.375,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "dbea92a07cc4e9acc5fb87952628601484a0ec5e617b7fd493de8a60aaff5687",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 17.220376431003388,
+    "generated_tokens": 18
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 14,
+      "id": "learning-test-masked-row-argmax-14",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936261098,
+    "generation_seed": 2926261098,
+    "reward": 0.25,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "fb7edbbd2cbedac6d6856f0c86abfc2e30e18178a0a14a43aad509880079a70d",
+    "source_unchanged": true,
+    "policy_valid": true,
+    "seconds": 19.301750544000242,
+    "generated_tokens": 27
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 14,
+      "id": "learning-test-masked-row-argmax-14",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936262107,
+    "generation_seed": 2926262107,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "3a789a3e3cd20ac832060f5dd752b87fc54e9a87055306d05bc10411675b7ce4",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 21.017773780004063,
+    "generated_tokens": 33
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 14,
+      "id": "learning-test-masked-row-argmax-14",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936263116,
+    "generation_seed": 2926263116,
+    "reward": 0.25,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "416b4aebf38e0d93f292b75cd82d8b076bd5f7d0d1d94d5591be16babc39b29f",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 20.302640148001956,
+    "generated_tokens": 30
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 14,
+      "id": "learning-test-masked-row-argmax-14",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        3
+      ]
+    },
+    "input_seed": 2936264125,
+    "generation_seed": 2926264125,
+    "reward": 0.3333333333333333,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "c056fb1c59f8a0fb976d2cd8e10ddce3e805102530d34643fb34f5ea4043f4bf",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.19608614200115,
+    "generated_tokens": 21
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 15,
+      "id": "learning-test-masked-row-argmax-15",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936271105,
+    "generation_seed": 2926271105,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "474629dfb1331f5801862ed200b192fd8093334d0fdc0781602d2a77732e755a",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.81381503600278,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 15,
+      "id": "learning-test-masked-row-argmax-15",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936272114,
+    "generation_seed": 2926272114,
+    "reward": 0.5,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "474629dfb1331f5801862ed200b192fd8093334d0fdc0781602d2a77732e755a",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.848266911998508,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 15,
+      "id": "learning-test-masked-row-argmax-15",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936273123,
+    "generation_seed": 2926273123,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "474629dfb1331f5801862ed200b192fd8093334d0fdc0781602d2a77732e755a",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.825324865996663,
+    "generated_tokens": 24
+  },
+  {
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "test",
+      "variant": 15,
+      "id": "learning-test-masked-row-argmax-15",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        2,
+        4
+      ]
+    },
+    "input_seed": 2936274132,
+    "generation_seed": 2926274132,
+    "reward": 0.5833333333333334,
+    "config_sha256": "6d9cae4894a9b603aab72ac4398d8d8356822e96f3896c10bfd775ac2eeb56dd",
+    "source_sha256": "474629dfb1331f5801862ed200b192fd8093334d0fdc0781602d2a77732e755a",
+    "source_unchanged": false,
+    "policy_valid": true,
+    "seconds": 18.951572397003474,
+    "generated_tokens": 24
+  }
+]

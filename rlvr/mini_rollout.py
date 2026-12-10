@@ -43,7 +43,7 @@ class EpisodeEnvironment(DockerEnvironment):
             env={
                 "HOME": "/app",
                 "CUDA_HOME": "/usr/local/cuda",
-                "TORCH_CUDA_ARCH_LIST": "8.7",
+                "TORCH_CUDA_ARCH_LIST": config.get("cuda_arch", "8.7"),
                 "MAX_JOBS": "1",
                 "OMP_NUM_THREADS": "2",
                 "OPENBLAS_NUM_THREADS": "1",
@@ -157,19 +157,22 @@ class LocalQLoRAModel:
         return {"model_name": self.config["model"], **kwargs}
 
     def serialize(self):
-        return {
-            "info": {
-                "config": {
-                    "model": {
-                        "model_name": self.config["model"],
-                        "revision": self.config["revision"],
-                        "adapter": self.adapter,
-                        "model_class": "rlvr.mini_rollout.LocalQLoRAModel",
-                        "temperature": self.config["temperature"],
-                    }
-                }
-            }
+        metadata = {
+            "model_name": self.config["model"],
+            "revision": self.config["revision"],
+            "adapter": self.adapter,
+            "model_class": "rlvr.mini_rollout.LocalQLoRAModel",
+            "temperature": self.config["temperature"],
         }
+        if "runtime_backend" in self.config:
+            metadata["runtime_backend"] = self.config["runtime_backend"]
+        if "collect_logprobs" in self.config:
+            metadata["collect_logprobs"] = self.config["collect_logprobs"]
+        if "policy_compute_dtype" in self.config:
+            metadata["policy_compute_dtype"] = self.config["policy_compute_dtype"]
+        if "repair_action_format" in self.config:
+            metadata["repair_action_format"] = self.config["repair_action_format"]
+        return {"info": {"config": {"model": metadata}}}
 
     def format_message(self, **kwargs):
         return kwargs
@@ -247,6 +250,11 @@ def episode(
     model_factory=LocalQLoRAModel,
     repair_spec=None,
 ):
+    if (
+        config.get("runtime_backend") in ("persistent-v1", "resident-train-v1")
+        and model_factory is LocalQLoRAModel
+    ):
+        raise ValueError("Persistent provenance requires an actual persistent model factory")
     directory.mkdir(parents=True, exist_ok=False)
     workspace = directory / "workspace"
     workspace.mkdir(mode=0o700)
@@ -255,6 +263,13 @@ def episode(
     from .repair.benchmark import prepare_workspace, prompt as repair_prompt
 
     prepare_workspace(workspace, repair_spec)
+    if config.get("repair_action_format") in ("short-patch-v1", "short-patch-eval-v1"):
+        from functools import partial
+        from .learning.short_patch import prepare, prompt as short_prompt
+
+        allow = config["repair_action_format"] == "short-patch-eval-v1"
+        prepare(workspace, repair_spec, allow_evaluation=allow)
+        repair_prompt = partial(short_prompt, allow_evaluation=allow)
     model = model_factory(config, config_path, adapter, directory, seed)
     environment = EpisodeEnvironment(workspace, config)
     model.deadline = environment.deadline = time.monotonic() + config["agent_wall_time_seconds"]

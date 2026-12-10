@@ -1,0 +1,1158 @@
+[
+  {
+    "rollouts": 200,
+    "group": 25,
+    "weights_sha256": "d8ccbbfc64c4493ea72649f4091116dc320b13ef870a9f1333f1c25dbfc0fcb6",
+    "training_probe": {
+      "diagnostic_only": true,
+      "pairs": 8,
+      "base": 0.234375,
+      "rl": 0.4479166666666667,
+      "difference": 0.21354166666666669,
+      "relative_percent": 91.11111111111111,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        -0.08333333333333331,
+        0.0,
+        0.0,
+        0.20833333333333337,
+        0.5416666666666666,
+        0.5416666666666666,
+        0.0,
+        0.5
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 4,
+      "ties": 3,
+      "losses": 1,
+      "difference_ci95": [
+        0.078125,
+        0.31770833333333337
+      ],
+      "programs": 2,
+      "seed_pairs_per_program": {
+        "learning-train-masked-row-argmax-3": 4,
+        "learning-train-masked-row-argmax-6": 4
+      },
+      "by_program": {
+        "learning-train-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 3,
+            "id": "learning-train-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.3645833333333333,
+          "tuned": 0.39583333333333337,
+          "difference": 0.031250000000000014
+        },
+        "learning-train-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 6,
+            "id": "learning-train-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              3,
+              4
+            ]
+          },
+          "base": 0.10416666666666666,
+          "tuned": 0.5,
+          "difference": 0.3958333333333333
+        }
+      }
+    },
+    "development": {
+      "diagnostic_only": true,
+      "pairs": 16,
+      "base": 0.3255208333333333,
+      "rl": 0.3958333333333333,
+      "difference": 0.0703125,
+      "relative_percent": 21.6,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        -0.25,
+        0.375,
+        0.08333333333333331,
+        0.125,
+        0.3333333333333333,
+        0.5,
+        0.0,
+        0.08333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        -0.41666666666666663,
+        -0.04166666666666663,
+        0.0
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 7,
+      "ties": 6,
+      "losses": 3,
+      "difference_ci95": [
+        -0.015625000000000003,
+        0.15885416666666666
+      ],
+      "programs": 8,
+      "seed_pairs_per_program": {
+        "learning-development-masked-row-argmax-0": 2,
+        "learning-development-masked-row-argmax-1": 2,
+        "learning-development-masked-row-argmax-2": 2,
+        "learning-development-masked-row-argmax-3": 2,
+        "learning-development-masked-row-argmax-4": 2,
+        "learning-development-masked-row-argmax-5": 2,
+        "learning-development-masked-row-argmax-6": 2,
+        "learning-development-masked-row-argmax-7": 2
+      },
+      "by_program": {
+        "learning-development-masked-row-argmax-0": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 0,
+            "id": "learning-development-masked-row-argmax-0",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666669,
+          "tuned": 0.2916666666666667,
+          "difference": 0.0625
+        },
+        "learning-development-masked-row-argmax-1": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 1,
+            "id": "learning-development-masked-row-argmax-1",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              3
+            ]
+          },
+          "base": 0.35416666666666663,
+          "tuned": 0.4583333333333333,
+          "difference": 0.10416666666666666
+        },
+        "learning-development-masked-row-argmax-2": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 2,
+            "id": "learning-development-masked-row-argmax-2",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.6458333333333333,
+          "difference": 0.41666666666666663
+        },
+        "learning-development-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 3,
+            "id": "learning-development-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              2
+            ]
+          },
+          "base": 0.20833333333333334,
+          "tuned": 0.25,
+          "difference": 0.041666666666666664
+        },
+        "learning-development-masked-row-argmax-4": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 4,
+            "id": "learning-development-masked-row-argmax-4",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.4166666666666667,
+          "tuned": 0.4166666666666667,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-5": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 5,
+            "id": "learning-development-masked-row-argmax-5",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.5208333333333333,
+          "tuned": 0.5208333333333333,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 6,
+            "id": "learning-development-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.1875,
+          "difference": -0.04166666666666666
+        },
+        "learning-development-masked-row-argmax-7": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 7,
+            "id": "learning-development-masked-row-argmax-7",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.41666666666666663,
+          "tuned": 0.39583333333333337,
+          "difference": -0.020833333333333315
+        }
+      }
+    }
+  },
+  {
+    "rollouts": 504,
+    "group": 63,
+    "weights_sha256": "58a087856a4c223d7edcb274473c6371a7cb66add09a46877b754f43db975ee4",
+    "training_probe": {
+      "diagnostic_only": true,
+      "pairs": 8,
+      "base": 0.234375,
+      "rl": 0.4895833333333333,
+      "difference": 0.2552083333333333,
+      "relative_percent": 108.88888888888889,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.0,
+        0.08333333333333331,
+        0.0,
+        0.08333333333333331,
+        0.5416666666666666,
+        0.625,
+        0.20833333333333331,
+        0.5
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "difference_ci95": [
+        0.16666666666666663,
+        0.32291666666666663
+      ],
+      "programs": 2,
+      "seed_pairs_per_program": {
+        "learning-train-masked-row-argmax-3": 4,
+        "learning-train-masked-row-argmax-6": 4
+      },
+      "by_program": {
+        "learning-train-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 3,
+            "id": "learning-train-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.3645833333333333,
+          "tuned": 0.40625,
+          "difference": 0.04166666666666666
+        },
+        "learning-train-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 6,
+            "id": "learning-train-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              3,
+              4
+            ]
+          },
+          "base": 0.10416666666666666,
+          "tuned": 0.5729166666666666,
+          "difference": 0.46875
+        }
+      }
+    },
+    "development": {
+      "diagnostic_only": true,
+      "pairs": 16,
+      "base": 0.3255208333333333,
+      "rl": 0.4817708333333333,
+      "difference": 0.15625,
+      "relative_percent": 48.00000000000001,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.37499999999999994,
+        0.375,
+        0.08333333333333331,
+        0.0,
+        0.3333333333333333,
+        0.7083333333333334,
+        0.0,
+        0.4583333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        -0.16666666666666663,
+        0.0,
+        0.0
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 7,
+      "ties": 8,
+      "losses": 1,
+      "difference_ci95": [
+        0.09635416666666667,
+        0.21614583333333334
+      ],
+      "programs": 8,
+      "seed_pairs_per_program": {
+        "learning-development-masked-row-argmax-0": 2,
+        "learning-development-masked-row-argmax-1": 2,
+        "learning-development-masked-row-argmax-2": 2,
+        "learning-development-masked-row-argmax-3": 2,
+        "learning-development-masked-row-argmax-4": 2,
+        "learning-development-masked-row-argmax-5": 2,
+        "learning-development-masked-row-argmax-6": 2,
+        "learning-development-masked-row-argmax-7": 2
+      },
+      "by_program": {
+        "learning-development-masked-row-argmax-0": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 0,
+            "id": "learning-development-masked-row-argmax-0",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666669,
+          "tuned": 0.6041666666666666,
+          "difference": 0.375
+        },
+        "learning-development-masked-row-argmax-1": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 1,
+            "id": "learning-development-masked-row-argmax-1",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              3
+            ]
+          },
+          "base": 0.35416666666666663,
+          "tuned": 0.3958333333333333,
+          "difference": 0.04166666666666666
+        },
+        "learning-development-masked-row-argmax-2": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 2,
+            "id": "learning-development-masked-row-argmax-2",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.75,
+          "difference": 0.5208333333333334
+        },
+        "learning-development-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 3,
+            "id": "learning-development-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              2
+            ]
+          },
+          "base": 0.20833333333333334,
+          "tuned": 0.4375,
+          "difference": 0.22916666666666666
+        },
+        "learning-development-masked-row-argmax-4": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 4,
+            "id": "learning-development-masked-row-argmax-4",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.4166666666666667,
+          "tuned": 0.4166666666666667,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-5": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 5,
+            "id": "learning-development-masked-row-argmax-5",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.5208333333333333,
+          "tuned": 0.5208333333333333,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 6,
+            "id": "learning-development-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.3125,
+          "difference": 0.08333333333333334
+        },
+        "learning-development-masked-row-argmax-7": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 7,
+            "id": "learning-development-masked-row-argmax-7",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.41666666666666663,
+          "tuned": 0.41666666666666663,
+          "difference": 0.0
+        }
+      }
+    }
+  },
+  {
+    "rollouts": 1000,
+    "group": 125,
+    "weights_sha256": "c729e23b45c6cf664758be32d5817e81a52d1ba1f2ac5a9fba2104ad61054c9b",
+    "training_probe": {
+      "diagnostic_only": true,
+      "pairs": 8,
+      "base": 0.234375,
+      "rl": 0.4895833333333333,
+      "difference": 0.2552083333333333,
+      "relative_percent": 108.88888888888889,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.0,
+        0.08333333333333331,
+        0.0,
+        0.08333333333333331,
+        0.5416666666666666,
+        0.625,
+        0.20833333333333331,
+        0.5
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "difference_ci95": [
+        0.16666666666666663,
+        0.32291666666666663
+      ],
+      "programs": 2,
+      "seed_pairs_per_program": {
+        "learning-train-masked-row-argmax-3": 4,
+        "learning-train-masked-row-argmax-6": 4
+      },
+      "by_program": {
+        "learning-train-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 3,
+            "id": "learning-train-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.3645833333333333,
+          "tuned": 0.40625,
+          "difference": 0.04166666666666666
+        },
+        "learning-train-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 6,
+            "id": "learning-train-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              3,
+              4
+            ]
+          },
+          "base": 0.10416666666666666,
+          "tuned": 0.5729166666666666,
+          "difference": 0.46875
+        }
+      }
+    },
+    "development": {
+      "diagnostic_only": true,
+      "pairs": 16,
+      "base": 0.3255208333333333,
+      "rl": 0.4817708333333333,
+      "difference": 0.15625,
+      "relative_percent": 48.00000000000001,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.37499999999999994,
+        0.375,
+        0.08333333333333331,
+        0.0,
+        0.3333333333333333,
+        0.7083333333333334,
+        0.0,
+        0.4583333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        -0.16666666666666663,
+        0.0,
+        0.0
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 7,
+      "ties": 8,
+      "losses": 1,
+      "difference_ci95": [
+        0.09635416666666667,
+        0.21614583333333334
+      ],
+      "programs": 8,
+      "seed_pairs_per_program": {
+        "learning-development-masked-row-argmax-0": 2,
+        "learning-development-masked-row-argmax-1": 2,
+        "learning-development-masked-row-argmax-2": 2,
+        "learning-development-masked-row-argmax-3": 2,
+        "learning-development-masked-row-argmax-4": 2,
+        "learning-development-masked-row-argmax-5": 2,
+        "learning-development-masked-row-argmax-6": 2,
+        "learning-development-masked-row-argmax-7": 2
+      },
+      "by_program": {
+        "learning-development-masked-row-argmax-0": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 0,
+            "id": "learning-development-masked-row-argmax-0",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666669,
+          "tuned": 0.6041666666666666,
+          "difference": 0.375
+        },
+        "learning-development-masked-row-argmax-1": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 1,
+            "id": "learning-development-masked-row-argmax-1",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              3
+            ]
+          },
+          "base": 0.35416666666666663,
+          "tuned": 0.3958333333333333,
+          "difference": 0.04166666666666666
+        },
+        "learning-development-masked-row-argmax-2": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 2,
+            "id": "learning-development-masked-row-argmax-2",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.75,
+          "difference": 0.5208333333333334
+        },
+        "learning-development-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 3,
+            "id": "learning-development-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              2
+            ]
+          },
+          "base": 0.20833333333333334,
+          "tuned": 0.4375,
+          "difference": 0.22916666666666666
+        },
+        "learning-development-masked-row-argmax-4": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 4,
+            "id": "learning-development-masked-row-argmax-4",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.4166666666666667,
+          "tuned": 0.4166666666666667,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-5": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 5,
+            "id": "learning-development-masked-row-argmax-5",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.5208333333333333,
+          "tuned": 0.5208333333333333,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 6,
+            "id": "learning-development-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.3125,
+          "difference": 0.08333333333333334
+        },
+        "learning-development-masked-row-argmax-7": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 7,
+            "id": "learning-development-masked-row-argmax-7",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.41666666666666663,
+          "tuned": 0.41666666666666663,
+          "difference": 0.0
+        }
+      }
+    }
+  },
+  {
+    "rollouts": 2000,
+    "group": 250,
+    "weights_sha256": "c28128ba1b19a42a54f9ace392ab9efb2be34ee002e566d13bf55c14bf63e954",
+    "training_probe": {
+      "diagnostic_only": true,
+      "pairs": 8,
+      "base": 0.234375,
+      "rl": 0.4895833333333333,
+      "difference": 0.2552083333333333,
+      "relative_percent": 108.88888888888889,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.0,
+        0.08333333333333331,
+        0.0,
+        0.08333333333333331,
+        0.5416666666666666,
+        0.625,
+        0.20833333333333331,
+        0.5
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "difference_ci95": [
+        0.16666666666666663,
+        0.32291666666666663
+      ],
+      "programs": 2,
+      "seed_pairs_per_program": {
+        "learning-train-masked-row-argmax-3": 4,
+        "learning-train-masked-row-argmax-6": 4
+      },
+      "by_program": {
+        "learning-train-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 3,
+            "id": "learning-train-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.3645833333333333,
+          "tuned": 0.40625,
+          "difference": 0.04166666666666666
+        },
+        "learning-train-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "train",
+            "variant": 6,
+            "id": "learning-train-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              3,
+              4
+            ]
+          },
+          "base": 0.10416666666666666,
+          "tuned": 0.5729166666666666,
+          "difference": 0.46875
+        }
+      }
+    },
+    "development": {
+      "diagnostic_only": true,
+      "pairs": 16,
+      "base": 0.3255208333333333,
+      "rl": 0.4895833333333333,
+      "difference": 0.1640625,
+      "relative_percent": 50.4,
+      "fully_correct_base": 0,
+      "fully_correct_rl": 0,
+      "pair_differences": [
+        0.37499999999999994,
+        0.375,
+        0.08333333333333331,
+        0.0,
+        0.3333333333333333,
+        0.7083333333333334,
+        0.0,
+        0.4583333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        -0.16666666666666663,
+        0.0,
+        0.125
+      ],
+      "uncertainty_note": "Paired seed bootstrap within each fixed repair program; excludes training-run variance and generalization beyond the frozen program suite.",
+      "wins": 8,
+      "ties": 7,
+      "losses": 1,
+      "difference_ci95": [
+        0.09895833333333334,
+        0.22916666666666666
+      ],
+      "programs": 8,
+      "seed_pairs_per_program": {
+        "learning-development-masked-row-argmax-0": 2,
+        "learning-development-masked-row-argmax-1": 2,
+        "learning-development-masked-row-argmax-2": 2,
+        "learning-development-masked-row-argmax-3": 2,
+        "learning-development-masked-row-argmax-4": 2,
+        "learning-development-masked-row-argmax-5": 2,
+        "learning-development-masked-row-argmax-6": 2,
+        "learning-development-masked-row-argmax-7": 2
+      },
+      "by_program": {
+        "learning-development-masked-row-argmax-0": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 0,
+            "id": "learning-development-masked-row-argmax-0",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666669,
+          "tuned": 0.6041666666666666,
+          "difference": 0.375
+        },
+        "learning-development-masked-row-argmax-1": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 1,
+            "id": "learning-development-masked-row-argmax-1",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              3
+            ]
+          },
+          "base": 0.35416666666666663,
+          "tuned": 0.3958333333333333,
+          "difference": 0.04166666666666666
+        },
+        "learning-development-masked-row-argmax-2": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 2,
+            "id": "learning-development-masked-row-argmax-2",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.75,
+          "difference": 0.5208333333333334
+        },
+        "learning-development-masked-row-argmax-3": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 3,
+            "id": "learning-development-masked-row-argmax-3",
+            "language_version": "cuda-scalar-v2",
+            "guard": "nested",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              2
+            ]
+          },
+          "base": 0.20833333333333334,
+          "tuned": 0.4375,
+          "difference": 0.22916666666666666
+        },
+        "learning-development-masked-row-argmax-4": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 4,
+            "id": "learning-development-masked-row-argmax-4",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.4166666666666667,
+          "tuned": 0.4166666666666667,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-5": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 5,
+            "id": "learning-development-masked-row-argmax-5",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "forward",
+            "row_order": "reverse",
+            "faults": [
+              0,
+              4
+            ]
+          },
+          "base": 0.5208333333333333,
+          "tuned": 0.5208333333333333,
+          "difference": 0.0
+        },
+        "learning-development-masked-row-argmax-6": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 6,
+            "id": "learning-development-masked-row-argmax-6",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "forward",
+            "faults": [
+              0,
+              1
+            ]
+          },
+          "base": 0.22916666666666666,
+          "tuned": 0.3125,
+          "difference": 0.08333333333333334
+        },
+        "learning-development-masked-row-argmax-7": {
+          "instance": {
+            "suite": "cuda-learning-v1",
+            "task": "masked-row-argmax",
+            "split": "development",
+            "variant": 7,
+            "id": "learning-development-masked-row-argmax-7",
+            "language_version": "cuda-scalar-v2",
+            "guard": "continue",
+            "column_order": "reverse",
+            "row_order": "reverse",
+            "faults": [
+              1,
+              4
+            ]
+          },
+          "base": 0.41666666666666663,
+          "tuned": 0.47916666666666663,
+          "difference": 0.0625
+        }
+      }
+    }
+  }
+]

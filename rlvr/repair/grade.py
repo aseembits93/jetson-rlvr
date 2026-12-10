@@ -27,6 +27,11 @@ def stage_tests(path, spec):
         "verifier.py",
     ):
         shutil.copyfile(ROOT / "rlvr/repair" / name, package / name)
+    if spec.get("suite") == "cuda-learning-v1":
+        learning = package.parent / "learning"
+        learning.mkdir()
+        (learning / "__init__.py").write_text("")
+        shutil.copyfile(ROOT / "rlvr/learning/tasks.py", learning / "tasks.py")
     write_json(path / "instance.json", spec)
     (path / "test.sh").write_text(
         '#!/bin/bash\nset -euo pipefail\nexport PYTHONPATH=/tests\nexport PYTHONDONTWRITEBYTECODE=1\nexec python3 -m rlvr.repair.verifier --seed "${RLVR_EVALUATION_SEED:?}"\n'
@@ -57,6 +62,8 @@ def grade(config, source, spec, seed, output):
             "none",
             "--runtime",
             "nvidia",
+            "-e",
+            "RLVR_CUDA_ARCH=sm_" + config.get("cuda_arch", "8.7").replace(".", ""),
             "-e",
             "NVIDIA_VISIBLE_DEVICES=all",
             "-e",

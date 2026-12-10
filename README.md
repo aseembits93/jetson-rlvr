@@ -1,50 +1,48 @@
 # Jetson RLVR
 
-Train a coding model with reinforcement learning from verifiable rewards on an
-**8 GB NVIDIA Jetson Orin Nano**. Everything runs locally: Qwen2.5-Coder-3B-Instruct
-with NF4 QLoRA, the mini-swe-agent coding harness, CUDA verification, and Harbor
-evaluation.
+**Built with Qwen.** Train and evaluate CUDA repair agents with **Qwen2.5-Coder-3B-Instruct**, NF4 QLoRA,
+mini-swe-agent, and protected verifiable rewards. The repository supports an
+**8 GB Jetson Orin Nano** and optional T4 training with final evaluation on Jetson.
 
-The agent repairs CUDA kernels in a working scaffold. The three [Harbor packages](tasks/README.md) are:
+Three standalone [Harbor packages](tasks/README.md) provide runnable CUDA environments:
 
-| Task | Required behavior |
+| Package | Behavior |
 |---|---|
-| [Masked row argmax](tasks/masked-row-argmax/) | Select the first eligible maximum; return −1 for empty masks |
-| [Row-prefix maximum](tasks/row-prefix-max/) | Compute inclusive prefix maxima independently within each row |
-| [Masked cumulative sum](tasks/masked-cumsum/) | Accumulate eligible values, including the current column |
+| [Masked row argmax](tasks/masked-row-argmax/) | First eligible maximum; −1 for an empty mask |
+| [Row-prefix maximum](tasks/row-prefix-max/) | Inclusive prefix maxima within each row |
+| [Masked cumulative sum](tasks/masked-cumsum/) | Inclusive accumulation of eligible values |
 
-Each episode permits four shell actions, 4,096 prompt tokens, and 1,024 generated
-tokens per action. The agent can inspect, edit, and test kernels.
-Only the final source reaches the protected verifier.
+Their agent budget is four shell actions, 4,096 prompt tokens, and 1,024 generated
+tokens per action. The protected verifier checks every case and averages three
+equally weighted families. Policy violations score zero; infrastructure failures
+abort. There is no speed or binary-success training bonus.
 
-The **graded correctness reward** averages three equally weighted families:
-small shapes, irregular shapes, and value edge cases. Each family contains eight
-checks. Policy violations score zero; infrastructure errors abort. Speed and
-binary success provide no training bonus.
+A separate [duration study](experiments/duration/README.md) trained on two shorter
+masked-argmax repair programs for 2,000 rollouts on T4. Each attempt used one action
+and at most 128 generated tokens. The frozen checkpoint was evaluated on Jetson:
 
-On a prepared Jetson:
+| Graded score | Base | RL | Relative gain |
+|---|---:|---:|---:|
+| Development | 0.320 | 0.445 | +39.0% |
+| Previously untouched test | 0.352 | 0.477 | **+35.5%** |
+
+This is improved partial correctness: **neither model fully solved any of the 64
+test attempts**. The test gain was +0.125, with a paired 95% interval of
+[+0.085, +0.164] conditional on the fixed suite. One training run does not establish
+training-seed robustness or improvement across the three full Harbor tasks.
+
+Recompute the published results without a GPU:
 
 ```bash
-python -m rlvr.configure --output artifacts/repair-config.json
-python -m rlvr.repair.search \
-  --config artifacts/repair-config.json --output artifacts/qualification
-python -m rlvr.repair.experiment \
-  --search artifacts/qualification --output artifacts/experiment
+git clone https://github.com/aseembits93/jetson-rlvr.git
+cd jetson-rlvr
+python3 -m rlvr.learning.report
 ```
 
-For direct Harbor runs, see [package instructions](tasks/README.md). Follow the
-[setup and experiment protocol](rlvr/repair/README.md) for training. It covers
-JetPack, separate policy and Harbor environments, the ARM64 Docker image, and
-reproducible commands. See also the [release validation procedure](docs/release-validation.md).
+Follow the [setup guide](rlvr/repair/README.md) for Harbor training, or the
+[study instructions](experiments/duration/README.md) to inspect the generator,
+retrain, or evaluate the released adapter. Release assets include the three
+packages, adapter, validation evidence, and checksums. Historical test programs
+are now public; future claims require fresh evaluation splits.
 
-Qualification checks repeated base attempts and fresh-input verifier consistency.
-Training then allows 36 groups of four trajectories. Harbor compares base and
-adapter on 24 development episodes; a passing development gate opens 144 held-out
-episodes. Both policies receive identical budgets and paired seeds. Program
-splits, checkpoint selection, and evaluation seeds are frozen before training.
-
-**Experimental:** qualification establishes learning potential, not demonstrated
-RL improvement. Reports retain failures, regressions, and uncertainty. Track `artifacts/experiment/state.json`. Model weights and run artifacts
-are generated locally.
-
-[Apache-2.0](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+[Code: Apache-2.0](LICENSE) · [Adapter: Qwen Research, non-commercial](licenses/Qwen-Research.txt) · [Notices](THIRD_PARTY.md)

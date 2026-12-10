@@ -2,9 +2,11 @@
 
 The default suite contains `masked-row-argmax`, `row-prefix-max`, and
 `masked-cumsum`. These contracts were selected using base-only difficulty and
-verifier checks. Qualification is a feasibility result; a completed RL
-improvement result is not claimed. A fresh installation repeats qualification
-instead of trusting an unverified success flag.
+verifier checks. Qualification is a feasibility result; improvement across this
+full three-task workflow has not been established. The completed
+[smaller duration study](../../experiments/duration/README.md) is a separate
+protocol. A fresh installation repeats qualification instead of trusting an
+unverified success flag.
 
 ## Task contracts
 

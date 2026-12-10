@@ -1,0 +1,8252 @@
+[
+  {
+    "group": 1,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.0,
+      0.2916666666666667,
+      0.375,
+      0.16666666666666666,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 2,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.5416666666666666,
+      0.0,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 3,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334,
+      0.20833333333333334
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 4,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.3333333333333333,
+      0.375,
+      0.375,
+      0.25,
+      0.375,
+      0.375
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 5,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.20833333333333334,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.20833333333333334,
+      0.0,
+      0.2916666666666667
+    ],
+    "unchanged": 3,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 6,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.625,
+      0.4583333333333333,
+      0.2916666666666667,
+      0.4583333333333333,
+      0.25,
+      0.2916666666666667,
+      0.16666666666666666
+    ],
+    "unchanged": 3,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 7,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 7,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 8,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.3333333333333333
+    ],
+    "unchanged": 6,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 9,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 10,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.625,
+      0.625,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 6,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 11,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.0,
+      0.0,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.375,
+      0.0
+    ],
+    "unchanged": 4,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 12,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.4583333333333333,
+      1.0,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 6,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 13,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 7,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 14,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.6666666666666666,
+      0.0,
+      0.2916666666666667
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 15,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.2916666666666667,
+      0.375,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.0
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 16,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5,
+      0.625,
+      0.375,
+      0.5833333333333334,
+      0.375,
+      0.5833333333333334,
+      0.25
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 17,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 18,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.25,
+      0.4166666666666667
+    ],
+    "unchanged": 5,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 19,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 6,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 20,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.25,
+      0.2916666666666667,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.125,
+      0.5833333333333334
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 21,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.20833333333333334,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 7,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 22,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.4166666666666667,
+      0.625,
+      0.4166666666666667,
+      0.625,
+      0.625,
+      0.625,
+      0.4166666666666667
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 23,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5833333333333334,
+      0.3333333333333333,
+      0.4583333333333333,
+      0.5833333333333334,
+      0.4583333333333333
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 24,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.3333333333333333,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 25,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 26,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 27,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.3333333333333333
+    ],
+    "unchanged": 7,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 28,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.4166666666666667,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 29,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 7,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 30,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.20833333333333334,
+      0.4583333333333333,
+      0.5,
+      0.5,
+      0.5,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 31,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "unchanged": 7,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 32,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.4166666666666667,
+      0.625
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 33,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 34,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 35,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 8,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 36,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 0.0002,
+    "update_attempts": 1
+  },
+  {
+    "group": 37,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.25,
+      0.25,
+      0.25,
+      0.4166666666666667,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "unchanged": 7,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0001,
+    "update_attempts": 2
+  },
+  {
+    "group": 38,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 0.0001,
+    "update_attempts": 1
+  },
+  {
+    "group": 39,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.375,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 4,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 2
+  },
+  {
+    "group": 40,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.625,
+      0.375,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 41,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.5416666666666666,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 3,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 42,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.3333333333333333,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 43,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.5,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.5,
+      0.4166666666666667,
+      0.5,
+      0.5
+    ],
+    "unchanged": 3,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 44,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 45,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.3333333333333333,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 46,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 47,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.25,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.5833333333333334,
+      0.4166666666666667
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 48,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 49,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 50,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 51,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.3333333333333333,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 52,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 53,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 54,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 55,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.375,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 56,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 57,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.375,
+      0.5,
+      0.375,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 2,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 58,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 59,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 60,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.2916666666666667,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 61,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 62,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 63,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 64,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 65,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 66,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 67,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 68,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 69,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.2916666666666667,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 70,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 71,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.3333333333333333,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 72,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 73,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 74,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 75,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 76,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 77,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 78,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 79,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 80,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5416666666666666,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 81,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 82,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 83,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 84,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 85,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 86,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 87,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 88,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 89,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 90,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 91,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.4166666666666667,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 92,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 93,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 94,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 95,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 96,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 97,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 98,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 99,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 100,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 101,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 102,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 103,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 104,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 105,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.375,
+      0.4583333333333333
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 106,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 107,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 108,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 109,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 110,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 111,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 112,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 113,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 114,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 115,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 116,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 117,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 118,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 119,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 120,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 121,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 122,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 123,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 124,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334,
+      0.7083333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 125,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 126,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 127,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 128,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 129,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 130,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.4166666666666667,
+      0.625
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 131,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 132,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 133,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 134,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 135,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 136,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 137,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 138,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 139,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.375,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 140,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 141,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 142,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 143,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 144,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 145,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 146,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 147,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 148,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 149,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 150,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 151,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 152,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 153,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 154,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 155,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 156,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 157,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 158,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 159,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 160,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 161,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 162,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 163,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 164,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 165,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 166,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 167,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.2916666666666667,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 168,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 169,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 170,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 171,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.3333333333333333,
+      0.375,
+      0.375
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 172,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 173,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 174,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 175,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 176,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.375,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 177,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 178,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 179,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 180,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 181,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 182,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 183,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 184,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 185,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 186,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 187,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 188,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 189,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 190,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 191,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 192,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 193,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 194,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 195,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 196,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 197,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 198,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 199,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 200,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 201,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 202,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 203,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 204,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 205,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 206,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.2916666666666667,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 207,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 208,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 209,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 1,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 210,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 211,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 212,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 213,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 214,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 215,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.3333333333333333
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 216,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 217,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 218,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 219,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 220,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 221,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 222,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 223,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 224,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 225,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 226,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 227,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 228,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 229,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 230,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 231,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unchanged": 1,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 232,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 233,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 234,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 235,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333,
+      0.4583333333333333
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 236,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 237,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 238,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 239,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667,
+      0.2916666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 240,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 241,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 242,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 243,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 244,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625,
+      0.625
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 245,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 246,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 247,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 248,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.5833333333333334
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 249,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 3,
+      "id": "learning-train-masked-row-argmax-3",
+      "language_version": "cuda-scalar-v2",
+      "guard": "nested",
+      "column_order": "reverse",
+      "row_order": "reverse",
+      "faults": [
+        1,
+        4
+      ]
+    },
+    "rewards": [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "unchanged": 0,
+    "updates": 0,
+    "skipped": "zero_reward_variance",
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  },
+  {
+    "group": 250,
+    "instance": {
+      "suite": "cuda-learning-v1",
+      "task": "masked-row-argmax",
+      "split": "train",
+      "variant": 6,
+      "id": "learning-train-masked-row-argmax-6",
+      "language_version": "cuda-scalar-v2",
+      "guard": "continue",
+      "column_order": "reverse",
+      "row_order": "forward",
+      "faults": [
+        3,
+        4
+      ]
+    },
+    "rewards": [
+      0.375,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666,
+      0.5416666666666666
+    ],
+    "unchanged": 1,
+    "updates": 2,
+    "skipped": null,
+    "learning_rate": 5e-05,
+    "update_attempts": 1
+  }
+]

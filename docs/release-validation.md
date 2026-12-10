@@ -61,3 +61,15 @@ Release only the validated commit after CPU CI also passes. Attach the package
 and policy summaries, dependency versions, checksums, and supported device
 information to the versioned release. Keep model-comparison claims tied to the
 separate frozen training and held-out evaluation reports.
+
+For releases that include the duration study, also run its 24-fixture conformance
+and configured numerical preflight on both Jetson and T4 using the same pinned
+NF4 files. Check cold/resident sampling, gradient direction, reset and saved
+checkpoint reload. Compare the published generator, prompts and input decks with
+the recorded implementation. Recompute every published score from the paired
+episode records with `python3 -m rlvr.learning.report`.
+
+Validate the released adapter bytes against the recorded weight digest. Record
+any publication-only changes to paths or metadata separately; never change
+weights or silently relabel old tests as newly held out. Include the loader's
+cache-management recovery and preserved failure in the study evidence.

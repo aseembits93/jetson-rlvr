@@ -12,6 +12,14 @@ def verify_episode(sample, trajectory, config, generation_seed, adapter):
         model_class="rlvr.mini_rollout.LocalQLoRAModel",
         temperature=config["temperature"],
     )
+    for field in (
+        "runtime_backend",
+        "collect_logprobs",
+        "policy_compute_dtype",
+        "repair_action_format",
+    ):
+        if field in config:
+            expected_model[field] = config[field]
     if (
         model != expected_model
         or info["mini_version"] != config["mini_swe_agent_version"]
@@ -36,7 +44,14 @@ def verify_episode(sample, trajectory, config, generation_seed, adapter):
             turn["seed"] != generation_seed + index
             or not 0 < len(turn["prompt_ids"]) <= config["max_prompt_tokens"]
             or not 0 < len(turn["completion_ids"]) <= config["max_new_tokens"]
-            or len(turn["old_logps"]) != len(turn["completion_ids"])
+            or (
+                config.get("collect_logprobs", True)
+                and len(turn["old_logps"]) != len(turn["completion_ids"])
+            )
+            or (
+                not config.get("collect_logprobs", True)
+                and (turn.get("logprobs_collected") is not False or turn["old_logps"])
+            )
         ):
             raise ValueError("Episode tokens or sampling seeds differ from the frozen budget")
     return True

@@ -31,12 +31,14 @@ def load_config(path):
 
         if config.get("environment_suite"):
             if (
-                config["environment_suite"] != environment_suite
+                config["environment_suite"] not in (environment_suite, "cuda-learning-v1")
                 or config.get("calibration_only")
                 or config.get("language_version") != "cuda-scalar-v2"
             ):
                 raise ValueError("Invalid frozen environment configuration")
             allowed = tuple(FAULTS)
+            if config["environment_suite"] == "cuda-learning-v1":
+                allowed = ("masked-row-argmax",)
         else:
             allowed = repair_tasks + (calibration_tasks if config.get("calibration_only") else ())
     else:
@@ -60,8 +62,26 @@ def load_config(path):
         raise ValueError("Temperature and learning rate must be positive")
     if bool(config.get("grader_host")) != bool(config.get("grader_repo")):
         raise ValueError("Set both grader_host and grader_repo, or neither")
-    if config.get("grader_profile", "original") not in ("jetson", "original"):
-        raise ValueError("grader_profile must be jetson or original")
+    if config.get("grader_profile", "original") not in ("jetson", "t4", "original"):
+        raise ValueError("Unknown grader profile")
+    if config.get("cuda_arch", "8.7") not in ("7.5", "8.7"):
+        raise ValueError("Only T4 and Jetson CUDA architectures are supported")
+    if config.get("policy_compute_dtype", "bfloat16") not in ("bfloat16", "float16"):
+        raise ValueError("Unsupported policy arithmetic")
+    if config.get("runtime_backend", "cold-v1") not in (
+        "cold-v1",
+        "persistent-v1",
+        "resident-train-v1",
+    ):
+        raise ValueError("Unsupported policy runtime")
+    if config.get("repair_action_format", "body-v1") not in (
+        "body-v1",
+        "short-patch-v1",
+        "short-patch-eval-v1",
+    ):
+        raise ValueError("Unsupported repair action format")
+    if "collect_logprobs" in config and type(config["collect_logprobs"]) is not bool:
+        raise ValueError("collect_logprobs must be boolean")
     if config.get("harness") != "mini-swe-agent" or config.get("mini_swe_agent_version") != "2.4.6":
         raise ValueError("This experiment requires mini-swe-agent 2.4.6")
     for key in (

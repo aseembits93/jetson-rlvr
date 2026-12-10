@@ -48,7 +48,7 @@ def run_unprivileged(command, directory, stdin="", timeout=15):
         PATH="/usr/local/cuda/bin:/usr/bin:/bin",
         HOME=str(directory),
         TMPDIR=str(directory),
-        LD_LIBRARY_PATH="/usr/local/cuda/lib64:/usr/lib/aarch64-linux-gnu/nvidia",
+        LD_LIBRARY_PATH="/usr/local/cuda/lib64:/usr/local/nvidia/lib64:/usr/lib/x86_64-linux-gnu:/usr/lib/aarch64-linux-gnu/nvidia",
         CUDA_CACHE_PATH=str(directory / "cuda-cache"),
     )
     # Candidate grammar forbids host calls; still bound and kill descendants.
@@ -107,6 +107,9 @@ def grade(candidate, spec, seed, logs):
     if ctypes.CDLL(None).prctl(4, 0, 0, 0, 0):
         raise RuntimeError("Cannot protect supervisor memory")
     deck = cases(spec["task"], seed)
+    arch = os.environ.get("RLVR_CUDA_ARCH", "sm_87")
+    if arch not in ("sm_87", "sm_75"):
+        raise ValueError("Unsupported verifier CUDA architecture")
     eligible, reason = policy(candidate, spec)
     report = dict(
         version=VERSION,
@@ -116,6 +119,8 @@ def grade(candidate, spec, seed, logs):
         policy_valid=eligible,
         policy_error=reason,
         cases=[],
+        case_deck_sha256=digest(json.dumps(deck, sort_keys=True)),
+        cuda_arch=arch,
     )
     result = None
     with tempfile.TemporaryDirectory(prefix="repair-executor-") as temporary:
@@ -130,7 +135,7 @@ def grade(candidate, spec, seed, logs):
                 [
                     "/usr/local/cuda/bin/nvcc",
                     "-O2",
-                    "-arch=sm_87",
+                    "-arch=" + arch,
                     str(staged),
                     "-o",
                     str(directory / "kernel"),
