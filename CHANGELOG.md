@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.1 — 2026-12-10
+
+- Make T4 training → frozen Jetson evaluation the only supported workflow.
+  Retire Jetson training instructions and the old 36-group experiment recipe.
+- Point every setup and evaluation guide to the T4-to-Jetson workflow; name the
+  Jetson bootstrap output an evaluation environment.
+- Keep model, harness, training, evaluation and verifier code, dependencies,
+  measured results and released adapter bytes unchanged from v0.3.0.
+
 ## v0.3.0 — 2026-12-10
 
 - Publish a reproducible two-program duration study: T4 RL training and frozen

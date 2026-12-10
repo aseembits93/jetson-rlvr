@@ -12,9 +12,10 @@ self-contained protected verifier, and an oracle `solution/solve.sh`.
 | [masked-cumsum](masked-cumsum/) | Inclusive cumulative sum over entries with mask 1 |
 
 Each published task is a fixed two-fault **training/development example**.
-It is not an unopened held-out test. The QLoRA experiment uses the same
-contracts and verifier while generating additional, disjoint program variants;
-see the [experiment protocol](../rlvr/repair/README.md).
+It is not an unopened held-out test. Model training runs on T4, followed by
+frozen evaluation on Jetson. The [supported workflow](../experiments/duration/README.md)
+uses a separate shorter generated suite; its measured gain does not establish
+improvement across these three full packages.
 
 ## Run with Harbor on Jetson
 
@@ -32,8 +33,10 @@ This builds the pinned ARM64 JetPack environment for each task and runs the
 three canonical solutions serially. Expected oracle reward is 1.0. Select one
 task with `--path tasks/masked-cumsum`, for example. Use fresh job names when
 rerunning. An oracle run tests the packages; it is not a trained-model result.
-Other Harbor agents can use the same packages. The local QLoRA model and
-mini-swe-agent comparison should use the [frozen experiment workflow](../rlvr/repair/README.md).
+Other Harbor agents can use the same packages. For the QLoRA model and
+mini-swe-agent comparison, train and select the checkpoint on T4, then use the
+[Jetson evaluation workflow](../experiments/duration/README.md). Jetson training
+is no longer supported.
 
 Jetson's environment adapter verifies static `network_mode: none`; it avoids
 Harbor's dynamic network sidecar, whose kernel features are absent on L4T.

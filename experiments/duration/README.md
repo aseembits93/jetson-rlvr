@@ -1,4 +1,8 @@
-# Longer RL training, frozen Jetson evaluation
+# T4 training → frozen Jetson evaluation
+
+**This is the only supported model workflow. Train on NVIDIA T4, select the
+checkpoint using development reward, then evaluate the frozen base and RL
+policies on Jetson. Jetson training is retired.**
 
 This is the small repair study behind the v0.3.0 results. It uses the same
 protected family-balanced correctness verifier as the Harbor packages, with a
@@ -71,12 +75,12 @@ prompt ceiling, 128 generated tokens and temperature 0.8.
 
 ## Prepare both devices
 
-Use the same v0.3.0 checkout at `$HOME/jetson-rlvr` on both hosts. Install `uv`,
+Use the same v0.3.1 checkout at `$HOME/jetson-rlvr` on both hosts. Install `uv`,
 Docker and the NVIDIA container runtime first. Jetson requires JetPack 6.2 with
 CUDA 12.6; T4 requires a driver supporting CUDA 12.8. Keep the device idle and
 use one GPU experiment at a time. Output directories and environments must be new.
 
-On Jetson:
+On Jetson, prepare the evaluation environment and pinned base:
 
 ```bash
 bash rlvr/bootstrap_jetson.sh "$PWD/.venv-policy"
@@ -112,9 +116,9 @@ Each device uses its own native runtime and image. Both load exactly the same
 NF4 files with FP16 compute/dequantization and FP32 rank-8 LoRA masters on
 `q_proj` and `v_proj`. Runtime identity and serialized weight identity are
 recorded separately. The T4 SDPA path explicitly repeats grouped K/V heads.
-This shorter study uses the asynchronous CUDA allocator. The full Harbor task
-workflow retains the native expandable allocator from `rlvr/env.sh`; it has
-lower memory pressure during the validated 5,120-token backward check on Jetson.
+This workflow uses the asynchronous CUDA allocator shown above. The native
+allocator in `rlvr/env.sh` is retained for historical package diagnostics; those
+isolated backward checks do not establish a viable Jetson training workflow.
 
 On **each** device, run:
 
@@ -128,12 +132,13 @@ On **each** device, run:
 Conformance checks 24 correct, partial, compile-error and policy-error fixtures
 using training programs only. Numerical preflight checks generation/replay,
 gradients, exact reset and checkpoint reload. Preflight artifacts are controls,
-never training data. Copy Jetson's `conformance/result.json` to T4 as
+never training data. Any synthetic optimizer steps on Jetson are discarded
+numerical self-tests, not model training. Copy Jetson's `conformance/result.json` to T4 as
 `artifacts/duration/jetson-conformance.json`.
 
 ## Train and evaluate a new run
 
-On T4:
+Run training **only on T4** (the trainer rejects Jetson configurations):
 
 ```bash
 .venv-policy/bin/python -u -m rlvr.learning.long_run \
@@ -152,7 +157,7 @@ occur at 200, 504, 1,000 and 2,000 rollouts. All rejected update attempts are ke
 
 After completion, copy the adapter directory named in `selected-checkpoint.json`
 to Jetson's `artifacts/duration/selected-adapter`, and copy `handoff.json` to
-`artifacts/duration/handoff.json`. On Jetson:
+`artifacts/duration/handoff.json`. Run the frozen evaluation **on Jetson**:
 
 ```bash
 .venv-policy/bin/python -u -m rlvr.learning.long_final \
@@ -168,7 +173,8 @@ The final report covers 16 development and 64 test attempts per policy separatel
 
 ## Evaluate the released checkpoint
 
-Download `jetson-rlvr-v0.3.0-adapter.tar.gz` and `SHA256SUMS` from the
+v0.3.1 corrects workflow documentation; the measured model and artifacts are
+unchanged. Download `jetson-rlvr-v0.3.0-adapter.tar.gz` and `SHA256SUMS` from the
 [release](https://github.com/aseembits93/jetson-rlvr/releases/tag/v0.3.0), verify
 its checksum, and extract it. With the prepared Jetson configuration and preflight:
 
