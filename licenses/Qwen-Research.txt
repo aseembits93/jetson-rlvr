@@ -16,7 +16,7 @@ By clicking to agree or by using or distributing any portion or element of the Q
     i. "Non-Commercial" shall mean for research or evaluation purposes only.
 
 2. Grant of Rights
-    a. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Alibaba Cloud's intellectual property or other rights owned by us embodied in the Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Materials FOR NON-COMMERCIAL PURPOSES ONLY. 
+    a. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Alibaba Cloud's intellectual property or other rights owned by us embodied in the Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Materials FOR NON-COMMERCIAL PURPOSES ONLY.
     b. If you are commercially using the Materials, you shall request a license from us.
 
 3. Redistribution
@@ -50,5 +50,5 @@ You may distribute copies or make the Materials, or derivative works thereof, av
     b. The People's Courts in Hangzhou City shall have exclusive jurisdiction over any dispute arising out of this Agreement.
 
 9. Other Terms and Conditions.
-    a. Any arrangements, understandings, or agreements regarding the Material not stated herein are separate from and independent of the terms and conditions of this Agreement. You shall request a separate license from us, if you use the Materials in ways not expressly agreed to in this Agreement. 
+    a. Any arrangements, understandings, or agreements regarding the Material not stated herein are separate from and independent of the terms and conditions of this Agreement. You shall request a separate license from us, if you use the Materials in ways not expressly agreed to in this Agreement.
     b. We shall not be bound by any additional or different terms or conditions communicated by you unless expressly agreed.
