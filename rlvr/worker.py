@@ -166,7 +166,7 @@ def update(args, config):
     scaler.update()
     post_update = None
     if config.get("measure_post_update", False):
-        from .learning.diagnose import comparison
+        from .learning.metrics import comparison
 
         model.eval()
         before, after = [], []

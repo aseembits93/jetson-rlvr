@@ -81,6 +81,7 @@ On Jetson:
 ```bash
 bash rlvr/bootstrap_jetson.sh "$PWD/.venv-policy"
 source rlvr/env.sh
+export PYTORCH_CUDA_ALLOC_CONF=backend:cudaMallocAsync
 export PYTHONNOUSERSITE=1
 docker build -f rlvr/Dockerfile.jetson -t rlvr-duration:jetson rlvr
 .venv-policy/bin/python -m rlvr.learning.configure --device jetson \
@@ -98,6 +99,7 @@ Copy that directory byte-for-byte to T4, without copying credentials. On T4:
 ```bash
 bash rlvr/bootstrap_t4.sh "$PWD/.venv-policy"
 source rlvr/env.sh
+export PYTORCH_CUDA_ALLOC_CONF=backend:cudaMallocAsync
 export PYTHONNOUSERSITE=1
 export TORCH_CUDA_ARCH_LIST=7.5
 docker build -f rlvr/Dockerfile.t4 -t rlvr-duration:t4 rlvr
@@ -110,6 +112,9 @@ Each device uses its own native runtime and image. Both load exactly the same
 NF4 files with FP16 compute/dequantization and FP32 rank-8 LoRA masters on
 `q_proj` and `v_proj`. Runtime identity and serialized weight identity are
 recorded separately. The T4 SDPA path explicitly repeats grouped K/V heads.
+This shorter study uses the asynchronous CUDA allocator. The full Harbor task
+workflow retains the native expandable allocator from `rlvr/env.sh`; it has
+lower memory pressure during the validated 5,120-token backward check on Jetson.
 
 On **each** device, run:
 

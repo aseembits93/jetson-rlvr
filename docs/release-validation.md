@@ -68,6 +68,9 @@ NF4 files. Check cold/resident sampling, gradient direction, reset and saved
 checkpoint reload. Compare the published generator, prompts and input decks with
 the recorded implementation. Recompute every published score from the paired
 episode records with `python3 -m rlvr.learning.report`.
+Use the study guide's explicit `backend:cudaMallocAsync` allocator override for
+these short controls; retain `expandable_segments:True` for the full Harbor
+policy check. Record the allocator used alongside each validation result.
 
 Validate the released adapter bytes against the recorded weight digest. Record
 any publication-only changes to paths or metadata separately; never change

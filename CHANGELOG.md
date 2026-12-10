@@ -10,8 +10,9 @@
   QLoRA updates, portable NF4 identity checks and T4 grouped-attention support.
 - Add checkpoint selection, exact optimizer rollback, numerical preflight,
   cross-device verifier conformance and released-checkpoint reproduction tools.
-- Release clean model-file cache pages before loading on Jetson and use the
-  CUDA asynchronous allocator in the documented environment.
+- Release clean model-file cache pages before loading on Jetson. Retain the
+  native expandable allocator for full Harbor tasks; explicitly select the
+  asynchronous allocator for the shorter duration study.
 - Preserve the three standalone Harbor tasks and their graded-only reward.
   Regenerate verifier files with explicit SM75/SM87 support and case-deck hashes.
 

@@ -7,4 +7,4 @@ export MAX_JOBS=1
 export OMP_NUM_THREADS=2
 export OPENBLAS_NUM_THREADS=1
 export TOKENIZERS_PARALLELISM=false
-export PYTORCH_CUDA_ALLOC_CONF=backend:cudaMallocAsync
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
