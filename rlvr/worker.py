@@ -207,7 +207,13 @@ def smoke(args, config):
     model, tokenizer = load(config, training=True)
     prompt = tokenizer.encode("Write a CUDA kernel to add two vectors.\n")
     completion = tokenizer.encode("__global__ void add(float* a, float* b, float* c) {")
+    if args.completion_tokens:
+        completion = (completion * (args.completion_tokens // len(completion) + 1))[
+            : args.completion_tokens
+        ]
     if args.tokens:
+        if args.tokens <= len(completion):
+            raise ValueError("The diagnostic needs both prompt and completion tokens")
         prompt = (prompt * ((args.tokens - len(completion)) // len(prompt) + 1))[
             : args.tokens - len(completion)
         ]
@@ -229,12 +235,11 @@ def smoke(args, config):
         weight_decay=0.0,
     )
     before = {name: p.detach().clone() for name, p in model.named_parameters() if p.requires_grad}
-    loss = clipped_loss(
-        completion_logps(model, prompt, completion, config, gradient=True),
-        old,
-        1.0,
-        config["clip_epsilon"],
-    )
+    replay = completion_logps(model, prompt, completion, config, gradient=True)
+    difference = (replay.detach() - old).abs().max().item()
+    if not torch.isfinite(replay).all() or difference > 0.2:
+        raise ValueError(f"Diagnostic behavior/replay log probabilities disagree: {difference}")
+    loss = clipped_loss(replay, old, 1.0, config["clip_epsilon"])
     scaler = torch.amp.GradScaler(
         "cuda", enabled=policy_dtype(config) == torch.float16, init_scale=1024.0
     )
@@ -255,6 +260,8 @@ def smoke(args, config):
         changed_tensors=changed,
         gradient_norm=norm.item(),
         tokens=len(prompt) + len(completion),
+        completion_tokens=len(completion),
+        max_logprob_difference=difference,
         **memory(),
     )
     save(model, None, args.output, result)
@@ -264,13 +271,13 @@ def smoke(args, config):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["turn", "update", "smoke"])
-    parser.add_argument("--config", default=str(ROOT / "rlvr/configs/jetson.json"))
+    parser.add_argument("--config", default=str(ROOT / "rlvr/configs/jetson-repair.json"))
     parser.add_argument("--adapter")
-    parser.add_argument("--task", choices=["deepselect-topk", "opencv-contours"])
     parser.add_argument("--step", type=int, default=0)
     parser.add_argument("--group")
     parser.add_argument("--request")
     parser.add_argument("--tokens", type=int)
+    parser.add_argument("--completion-tokens", type=int)
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     globals()[args.command](args, load_config(args.config))

@@ -8,9 +8,28 @@ from unittest.mock import patch
 from rlvr.core import ROOT, load_config
 from rlvr.release_check import diagnostic_config
 from rlvr.repair import rollout
+from rlvr import worker
 
 
 class ReleaseCheck(unittest.TestCase):
+    def test_full_budget_optimizer_command_accepts_completion_budget(self):
+        argv = [
+            "worker",
+            "smoke",
+            "--tokens",
+            "5120",
+            "--completion-tokens",
+            "1024",
+            "--output",
+            "unused-diagnostic-output",
+        ]
+        with patch("sys.argv", argv), patch.object(worker, "smoke") as smoke:
+            worker.main()
+        args, config = smoke.call_args.args
+        self.assertEqual(args.tokens, 5120)
+        self.assertEqual(args.completion_tokens, config["max_new_tokens"])
+        self.assertTrue(args.config.endswith("jetson-repair.json"))
+
     def test_public_episode_has_an_isolated_config(self):
         original = ROOT / "rlvr/configs/jetson-repair.json"
         original_bytes = original.read_bytes()
