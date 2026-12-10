@@ -183,14 +183,12 @@ class LocalQLoRAModel:
             observation_template="Exit code: {{ output.returncode }}\n{{ output.exception_info }}\n{{ output.output }}",
         )
 
-    def query(self, history, **kwargs):
+    def check_memory(self):
         from .run import check_memory
 
         check_memory(self.config)
-        index = len(self.turns)
-        request_path = self.directory / f"turn-{index:02d}-request.json"
-        output_path = self.directory / f"turn-{index:02d}.json"
-        write_json(request_path, {"messages": history, "seed": self.seed + index})
+
+    def generate_request(self, request_path, output_path, remaining):
         command = [
             sys.executable,
             "-u",
@@ -206,9 +204,6 @@ class LocalQLoRAModel:
         ]
         if self.adapter:
             command += ["--adapter", self.adapter]
-        remaining = getattr(self, "deadline", float("inf")) - time.monotonic()
-        if remaining <= 0:
-            raise TimeExceeded({"role": "user", "content": "Episode wall-time budget exhausted."})
         try:
             subprocess.run(
                 command,
@@ -220,6 +215,17 @@ class LocalQLoRAModel:
             raise TimeExceeded(
                 {"role": "user", "content": "Generation stopped at the episode wall-time budget."}
             ) from error
+
+    def query(self, history, **kwargs):
+        self.check_memory()
+        index = len(self.turns)
+        request_path = self.directory / f"turn-{index:02d}-request.json"
+        output_path = self.directory / f"turn-{index:02d}.json"
+        write_json(request_path, {"messages": history, "seed": self.seed + index})
+        remaining = getattr(self, "deadline", float("inf")) - time.monotonic()
+        if remaining <= 0:
+            raise TimeExceeded({"role": "user", "content": "Episode wall-time budget exhausted."})
+        self.generate_request(request_path, output_path, remaining)
         turn = read_json(output_path)
         self.turns.append(turn)
         message = self.format_message(
